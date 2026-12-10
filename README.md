@@ -8,11 +8,11 @@
 <img src="https://komarev.com/ghpvc/?username=xJRJx&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
 </p>
 
-<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;Brand+systems+generated+from+code;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
+<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Sora+%C2%B7+Veo;Brand+systems+generated+from+code;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account.
 
@@ -33,6 +33,11 @@ mindmap
       Midnight Ghost EN
       Fantôme de Minuit FR
       Search and metadata
+    Video and AI creative
+      Thumbnails and end screens
+      Shorts and TikTok covers
+      Ride overlays EN and FR
+      AI video lab
     Client work
       Pain et Pinot
     IT background
@@ -104,6 +109,63 @@ Websites built for real businesses, end to end.
 </tr>
 </table>
 
+<h2 id="video">🎬 Video &amp; AI creative</h2>
+
+Everything a night-ride video needs around the footage: covers, thumbnails, direction overlays, end screens and the mark itself. All of it is generated from code or built as templates, in English and French.
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/gallery/thumbnail-en.jpg" alt="YouTube thumbnail template" width="100%"><br><b>YouTube thumbnail</b><br><sub>Canva template: ride number, route and rider, ready for any photo.</sub></td>
+<td width="50%" valign="top"><img src="assets/gallery/endscreen-en.jpg" alt="YouTube end screen" width="100%"><br><b>End screen</b><br><sub>1920×1080, safe zones for the subscribe and next-video elements.</sub></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="25%" valign="top"><img src="assets/gallery/cover-en.jpg" alt="Shorts and TikTok cover, English" width="100%"><br><b>Cover · EN</b><br><sub>Shorts / TikTok, 1080×1920</sub></td>
+<td width="25%" valign="top"><img src="assets/gallery/cover-fr.jpg" alt="Shorts and TikTok cover, French" width="100%"><br><b>Cover · FR</b><br><sub>Same template, French copy</sub></td>
+<td width="25%" valign="top"><img src="assets/gallery/overlay-en-left.jpg" alt="Turn left overlay" width="100%"><br><b>Overlay · EN</b><br><sub>Transparent direction overlay on footage</sub></td>
+<td width="25%" valign="top"><img src="assets/gallery/overlay-fr-arrived.jpg" alt="Arrived overlay in French" width="100%"><br><b>Overlay · FR</b><br><sub>“Arrivé.” closing card</sub></td>
+</tr>
+</table>
+
+<details>
+<summary><b>✏️ Sketches: how the mark evolved</b></summary>
+<br>
+<table>
+<tr>
+<td width="33%" valign="top"><img src="assets/gallery/mark-v1.jpg" alt="First ghost mark" width="100%"><br><b>v1 · Ghost under the moon</b><br><sub>First idea: a ghost and a crescent.</sub></td>
+<td width="33%" valign="top"><img src="assets/gallery/mark-v2.jpg" alt="Rider mark" width="100%"><br><b>v2 · The rider</b><br><sub>The ghost gets a bike and a headlight: the channel is about the ride.</sub></td>
+<td width="33%" valign="top"><img src="assets/gallery/mark-avatar.jpg" alt="Channel avatar" width="100%"><br><b>v2 · Avatar</b><br><sub>Circle-safe version for YouTube and TikTok.</sub></td>
+</tr>
+</table>
+</details>
+
+**Production pipeline**
+
+```mermaid
+flowchart LR
+    A([Night ride<br/>camera footage]) --> B[Edit<br/>cut the route]
+    B --> C[Overlays<br/>EN and FR]
+    C --> D[AI video lab<br/>intro shots, b-roll]
+    D --> E[Thumbnail<br/>and cover]
+    E --> F([Publish<br/>YouTube EN + FR])
+```
+
+**AI video lab**
+
+The generators I work with for intros, b-roll, stills and voice. The first AI-made ride sequences are in progress and will land here with Ride 001.
+
+| Tool | What it is for | Status |
+|---|---|---|
+| **Higgsfield** | Cinematic camera moves and video models in one studio | 🧪 Exploring |
+| **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | 🧪 Exploring |
+| **Sora** · **Veo** | Longer, more realistic generated scenes | 🧪 Exploring |
+| **Midjourney** | Concept stills and mood frames | 🧪 Exploring |
+| **CapCut** | Editing, captions, vertical cuts | 🧪 Exploring |
+| **ElevenLabs** | Voice and sound in English and French | 🧪 Exploring |
+| **Canva** | Thumbnails, covers, avatar templates | ✅ In use |
+
 <h2 id="case-study">🧭 Case study: from brief to live channels</h2>
 
 Directed by Midnight Ghost and produced with an AI agent working through code, Canva and YouTube Studio. Every account step that needed a human was done by hand.
@@ -134,7 +196,7 @@ flowchart LR
 | 1 · Core | **Creator Ops+** | ✅ Demonstrated | Two YouTube channels set up end to end; bilingual metadata, tags, moderation, cross-links, watermark |
 | 2 · Design | **Brand Systems+** | ✅ Demonstrated | Rider mark and brand book; banners, end screens, direction overlays; five Canva templates |
 | 3 · Specialist | **AI Workflow+** | ✅ Demonstrated | Python → SVG → PNG in headless Chrome; Canva through its connector; Studio settings by browser automation, checked after save |
-| 4 · Expert | **AI Orchestration** | 🌙 In progress | TikTok in both languages; automated thumbnails and overlays per ride |
+| 4 · Expert | **AI Orchestration** | 🌙 In progress | TikTok in both languages; AI-generated ride sequences; automated thumbnails and overlays per ride |
 
 <sub>Self-assessed pathway, modelled on tiered IT certification ladders. Not issued by CompTIA or any exam body.</sub>
 
@@ -163,6 +225,18 @@ More than fifteen years of hands-on IT came before the AI layer. Roles are descr
 <img src="https://img.shields.io/badge/Canva-templates-9d8cff?style=flat-square&labelColor=12102a" alt="Canva">
 <img src="https://img.shields.io/badge/YouTube%20Studio-channel%20ops-9d8cff?style=flat-square&labelColor=12102a&logo=youtube&logoColor=white" alt="YouTube Studio">
 <img src="https://img.shields.io/badge/FiveM-game%20servers-9d8cff?style=flat-square&labelColor=12102a" alt="FiveM">
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Higgsfield-AI%20video-f2dfa4?style=flat-square&labelColor=12102a" alt="Higgsfield">
+<img src="https://img.shields.io/badge/Kling-AI%20video-f2dfa4?style=flat-square&labelColor=12102a" alt="Kling">
+<img src="https://img.shields.io/badge/Runway-AI%20video-f2dfa4?style=flat-square&labelColor=12102a" alt="Runway">
+<img src="https://img.shields.io/badge/Luma-AI%20video-f2dfa4?style=flat-square&labelColor=12102a" alt="Luma">
+<img src="https://img.shields.io/badge/Sora-AI%20video-f2dfa4?style=flat-square&labelColor=12102a&logo=openai&logoColor=white" alt="Sora">
+<img src="https://img.shields.io/badge/Veo-AI%20video-f2dfa4?style=flat-square&labelColor=12102a&logo=google&logoColor=white" alt="Veo">
+<img src="https://img.shields.io/badge/Midjourney-stills-f2dfa4?style=flat-square&labelColor=12102a" alt="Midjourney">
+<img src="https://img.shields.io/badge/CapCut-editing-f2dfa4?style=flat-square&labelColor=12102a" alt="CapCut">
+<img src="https://img.shields.io/badge/ElevenLabs-voice-f2dfa4?style=flat-square&labelColor=12102a&logo=elevenlabs&logoColor=white" alt="ElevenLabs">
 </p>
 
 <h2 id="activity">📈 Activity</h2>
