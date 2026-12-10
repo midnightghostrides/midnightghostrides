@@ -145,8 +145,8 @@ More than fifteen years of hands-on IT came before the AI layer. Roles are descr
 <p align="center"><img src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution city" width="100%"></p>
 
 <p align="center">
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=xJRJx&show_icons=true&include_all_commits=true&count_private=true&title_color=9d8cff&icon_color=f2dfa4&text_color=ecebf7&bg_color=12102a&hide_border=true" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xJRJx&layout=compact&langs_count=8&title_color=9d8cff&text_color=ecebf7&bg_color=12102a&hide_border=true" alt="Top languages">
+<img height="165" src="assets/generated/stats.svg" alt="GitHub stats">
+<img height="165" src="assets/generated/top-langs.svg" alt="Top languages">
 </p>
 
 <p align="center"><img src="https://streak-stats.demolab.com/?user=xJRJx&hide_border=true&background=12102A&ring=9D8CFF&fire=F2DFA4&currStreakLabel=F2DFA4&sideLabels=ECEBF7&currStreakNum=ECEBF7&sideNums=ECEBF7&dates=A9A6C9&stroke=2A2463" alt="Streak"></p>
