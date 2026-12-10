@@ -1,0 +1,169 @@
+<p align="center"><img src="assets/hero.svg" alt="Midnight Ghost · AI Workflow Designer · Brand Systems · Creator Ops" width="100%"></p>
+
+<p align="center">
+<a href="https://midnight-ghost.vercel.app"><img src="https://img.shields.io/badge/Portfolio-midnight--ghost.vercel.app-9d8cff?style=for-the-badge&labelColor=12102a" alt="Portfolio"></a>
+<a href="https://www.youtube.com/@midnightghostrides"><img src="https://img.shields.io/badge/YouTube-EN-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube English"></a>
+<a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/YouTube-FR-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube français"></a>
+<a href="https://github.com/xJRJx?tab=followers"><img src="https://img.shields.io/github/followers/xJRJx?style=for-the-badge&color=9d8cff&labelColor=12102a&logo=github" alt="GitHub followers"></a>
+<img src="https://komarev.com/ghpvc/?username=xJRJx&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
+</p>
+
+<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;Brand+systems+generated+from+code;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
+
+## 🗺️ Map
+
+[Midnight Ghost](#midnight-ghost) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+
+**Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account.
+
+```mermaid
+mindmap
+  root((Midnight Ghost))
+    AI workflow
+      AI agents and MCP tools
+      Python to SVG to PNG
+      Browser automation
+      Human review
+    Brand systems
+      Rider mark and brand book
+      Banners and end screens
+      Canva templates
+      EN and FR localisation
+    Creator ops
+      Midnight Ghost EN
+      Fantôme de Minuit FR
+      Search and metadata
+    IT background
+      Networks and cabling
+      System administration
+      Game server backends
+      Graphic design
+```
+
+<h2 id="midnight-ghost">🌙 Midnight Ghost</h2>
+
+A bilingual night-ride brand: a ghost on a bicycle rides from one place to another after dark. One brief, two languages, two channels, one portfolio site.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://midnight-ghost.vercel.app"><img src="assets/cards/site-en.jpg" alt="Midnight Ghost portfolio" width="100%"></a>
+
+<b><a href="https://midnight-ghost.vercel.app">Portfolio site</a></b><br>
+<sub>Skills pathway, the C++ to AI generation story, AI roles, case study, experience and contact. Built for people and for AI crawlers.</sub><br>
+<a href="https://midnight-ghost.vercel.app"><img alt="midnight-ghost.vercel.app status" src="https://img.shields.io/website?url=https%3A%2F%2Fmidnight-ghost.vercel.app&label=midnight-ghost.vercel.app&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <a href="https://github.com/xJRJx/midnight-ghost"><img alt="midnight-ghost repo" src="https://img.shields.io/badge/repo-midnight--ghost-12102a?style=flat-square&logo=github"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://midnight-ghost.vercel.app/fr/"><img src="assets/cards/site-fr.jpg" alt="Midnight Ghost, version française" width="100%"></a>
+
+<b><a href="https://midnight-ghost.vercel.app/fr/">Version française</a></b><br>
+<sub>The same portfolio in French, with hreflang links and its own share image.</sub><br>
+<a href="https://midnight-ghost.vercel.app/fr/"><img alt="French site status" src="https://img.shields.io/website?url=https%3A%2F%2Fmidnight-ghost.vercel.app%2Ffr%2F&label=%2Ffr%2F&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.youtube.com/@midnightghostrides"><img src="assets/cards/youtube-en.jpg" alt="Midnight Ghost YouTube channel" width="100%"></a>
+
+<b><a href="https://www.youtube.com/@midnightghostrides">Midnight Ghost</a></b> · YouTube, English<br>
+<sub>Night rides from A to B. Banner, avatar, watermark, keywords and upload defaults all set.</sub><br>
+<a href="https://www.youtube.com/@midnightghostrides"><img alt="@midnightghostrides" src="https://img.shields.io/badge/YouTube-%40midnightghostrides-12102a?style=flat-square&logo=youtube&logoColor=white"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="assets/cards/youtube-fr.jpg" alt="Fantôme de Minuit YouTube channel" width="100%"></a>
+
+<b><a href="https://www.youtube.com/@fantomedeminuitvelo">Fantôme de Minuit</a></b> · YouTube, français<br>
+<sub>The French twin channel, cross-linked with the English one.</sub><br>
+<a href="https://www.youtube.com/@fantomedeminuitvelo"><img alt="@fantomedeminuitvelo" src="https://img.shields.io/badge/YouTube-%40fantomedeminuitvelo-12102a?style=flat-square&logo=youtube&logoColor=white"></a>
+</td>
+</tr>
+</table>
+
+<h2 id="case-study">🧭 Case study: from brief to live channels</h2>
+
+Directed by Midnight Ghost and produced with an AI agent working through code, Canva and YouTube Studio. Every account step that needed a human was done by hand.
+
+```mermaid
+flowchart LR
+    A([A · Brief]) --> B[1 · Identity<br/>rider mark, palette, type]
+    B --> C[2 · Kit<br/>banners, overlays from code]
+    C --> D[3 · Templates<br/>Canva, EN and FR]
+    D --> E([B · Live<br/>2 channels + site])
+```
+
+| 2 | 5 | 31 | 4 |
+|:---:|:---:|:---:|:---:|
+| channels, one per language | Canva templates | channel keywords | brand colours |
+
+<p>
+<img src="https://img.shields.io/badge/Night-12102a?style=flat-square" alt="Night #12102A">
+<img src="https://img.shields.io/badge/Ghost-ecebf7?style=flat-square" alt="Ghost #ECEBF7">
+<img src="https://img.shields.io/badge/Lilac-9d8cff?style=flat-square" alt="Lilac #9D8CFF">
+<img src="https://img.shields.io/badge/Moon-f2dfa4?style=flat-square" alt="Moon #F2DFA4">
+</p>
+
+<h2 id="pathway">🎓 Skills pathway</h2>
+
+| Tier | Track | Status | Evidence |
+|---|---|---|---|
+| 1 · Core | **Creator Ops+** | ✅ Demonstrated | Two YouTube channels set up end to end; bilingual metadata, tags, moderation, cross-links, watermark |
+| 2 · Design | **Brand Systems+** | ✅ Demonstrated | Rider mark and brand book; banners, end screens, direction overlays; five Canva templates |
+| 3 · Specialist | **AI Workflow+** | ✅ Demonstrated | Python → SVG → PNG in headless Chrome; Canva through its connector; Studio settings by browser automation, checked after save |
+| 4 · Expert | **AI Orchestration** | 🌙 In progress | TikTok in both languages; automated thumbnails and overlays per ride |
+
+<sub>Self-assessed pathway, modelled on tiered IT certification ladders. Not issued by CompTIA or any exam body.</sub>
+
+<h2 id="experience">💼 Experience</h2>
+
+More than fifteen years of hands-on IT came before the AI layer. Roles are described by the work done.
+
+| Area | Role | What I did |
+|---|---|---|
+| 🤖 AI & automation | AI Workflow Designer | Direct AI agents to design, build and publish a two-language brand, with human review at every account step |
+| 🎮 AAA game credit | Contributor, *Grand Theft Auto VI* | Listed in the game's official credits |
+| 🕹️ Game backend | Project Development Manager | Built, scripted and ran FiveM (GTA V) roleplay servers end to end |
+| 🏢 Systems integration | Assistant Manager | CCTV, home automation, data and voice systems and web projects; supervised teams |
+| 🔌 Network infrastructure | IT Operations Manager | Cat5/Cat6 and fibre, LAN/WLAN, patch panels, IP cameras, access control, intercoms |
+| 🛡️ Security monitoring | Monitoring Specialist | Network and security monitoring, monitor walls |
+| 🖥️ System administration | IT System Administrator | Servers and IIS, IT policy, requirements and budgets |
+| 🎨 Design | Freelance Graphic Designer | Print and digital layouts in Photoshop, Illustrator and InDesign |
+
+<h2 id="stack">🧰 Stack</h2>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=py,js,html,css,nodejs,react,vite,vercel,git,github,windows,ps,ai,figma&perline=7&theme=dark" alt="Stack"></p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Claude-AI%20agents-9d8cff?style=flat-square&labelColor=12102a&logo=claude&logoColor=white" alt="Claude">
+<img src="https://img.shields.io/badge/MCP-tools-9d8cff?style=flat-square&labelColor=12102a" alt="MCP">
+<img src="https://img.shields.io/badge/Canva-templates-9d8cff?style=flat-square&labelColor=12102a" alt="Canva">
+<img src="https://img.shields.io/badge/YouTube%20Studio-channel%20ops-9d8cff?style=flat-square&labelColor=12102a&logo=youtube&logoColor=white" alt="YouTube Studio">
+<img src="https://img.shields.io/badge/FiveM-game%20servers-9d8cff?style=flat-square&labelColor=12102a" alt="FiveM">
+</p>
+
+<h2 id="activity">📈 Activity</h2>
+
+<p align="center"><img src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution city" width="100%"></p>
+
+<p align="center">
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=xJRJx&show_icons=true&include_all_commits=true&count_private=true&title_color=9d8cff&icon_color=f2dfa4&text_color=ecebf7&bg_color=12102a&hide_border=true" alt="GitHub stats">
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=xJRJx&layout=compact&langs_count=8&title_color=9d8cff&text_color=ecebf7&bg_color=12102a&hide_border=true" alt="Top languages">
+</p>
+
+<p align="center"><img src="https://streak-stats.demolab.com/?user=xJRJx&hide_border=true&background=12102A&ring=9D8CFF&fire=F2DFA4&currStreakLabel=F2DFA4&sideLabels=ECEBF7&currStreakNum=ECEBF7&sideNums=ECEBF7&dates=A9A6C9&stroke=2A2463" alt="Streak"></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg">
+  <img alt="Contribution snake" src="assets/generated/snake-light.svg" width="100%">
+</picture>
+
+<h2 id="contact">📫 Contact</h2>
+
+AI workflow projects, brand work, job offers or collaborations, in English or French.
+
+<p>
+<a href="https://midnight-ghost.vercel.app/#contact"><img src="https://img.shields.io/badge/Get%20in%20touch-contact%20form-9d8cff?style=for-the-badge&labelColor=12102a" alt="Contact form"></a>
+<a href="https://www.youtube.com/@midnightghostrides"><img src="https://img.shields.io/badge/Watch-Midnight%20Ghost-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="Midnight Ghost"></a>
+<a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/Regarder-Fant%C3%B4me%20de%20Minuit-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="Fantôme de Minuit"></a>
+</p>
+
+<p align="center"><sub>Status badges check each site live · cards are screenshots of the real site and channel banners · the 3D city and snake rebuild daily from contributions</sub></p>
