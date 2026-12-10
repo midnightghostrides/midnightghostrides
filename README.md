@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/hero.svg" alt="Midnight Ghost · AI Workflow Designer · Brand Systems · Creator Ops" width="100%"></p>
 
 <p align="center">
-<a href="https://xjrjx.github.io"><img src="https://img.shields.io/badge/Site-xjrjx.github.io-f2dfa4?style=for-the-badge&labelColor=12102a" alt="Site"></a>
+<a href="https://midnightghostrides.github.io"><img src="https://img.shields.io/badge/Site-midnightghostrides.github.io-f2dfa4?style=for-the-badge&labelColor=12102a" alt="Site"></a>
 <a href="https://midnight-ghost.vercel.app"><img src="https://img.shields.io/badge/Portfolio-midnight--ghost.vercel.app-9d8cff?style=for-the-badge&labelColor=12102a" alt="Portfolio"></a>
 <a href="https://www.youtube.com/@midnightghostrides"><img src="https://img.shields.io/badge/YouTube-EN-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube English"></a>
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/YouTube-FR-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube français"></a>
-<a href="https://github.com/xJRJx?tab=followers"><img src="https://img.shields.io/github/followers/xJRJx?style=for-the-badge&color=9d8cff&labelColor=12102a&logo=github" alt="GitHub followers"></a>
-<img src="https://komarev.com/ghpvc/?username=xJRJx&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
+<a href="https://github.com/midnightghostrides?tab=followers"><img src="https://img.shields.io/github/followers/midnightghostrides?style=for-the-badge&color=9d8cff&labelColor=12102a&logo=github" alt="GitHub followers"></a>
+<img src="https://komarev.com/ghpvc/?username=midnightghostrides&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
 </p>
 
 <p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Sora+%C2%B7+Veo;Brand+systems+generated+from+code;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
@@ -59,7 +59,7 @@ A bilingual night-ride brand: a ghost on a bicycle rides from one place to anoth
 
 <b><a href="https://midnight-ghost.vercel.app">Portfolio site</a></b><br>
 <sub>Skills pathway, the C++ to AI generation story, AI roles, case study, experience and contact. Built for people and for AI crawlers.</sub><br>
-<a href="https://midnight-ghost.vercel.app"><img alt="midnight-ghost.vercel.app status" src="https://img.shields.io/website?url=https%3A%2F%2Fmidnight-ghost.vercel.app&label=midnight-ghost.vercel.app&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <a href="https://github.com/xJRJx/midnight-ghost"><img alt="midnight-ghost repo" src="https://img.shields.io/badge/repo-midnight--ghost-12102a?style=flat-square&logo=github"></a>
+<a href="https://midnight-ghost.vercel.app"><img alt="midnight-ghost.vercel.app status" src="https://img.shields.io/website?url=https%3A%2F%2Fmidnight-ghost.vercel.app&label=midnight-ghost.vercel.app&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <a href="https://github.com/midnightghostrides/midnight-ghost"><img alt="midnight-ghost repo" src="https://img.shields.io/badge/repo-midnight--ghost-12102a?style=flat-square&logo=github"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://midnight-ghost.vercel.app/fr/"><img src="assets/cards/site-fr.jpg" alt="Midnight Ghost, version française" width="100%"></a>
@@ -249,7 +249,7 @@ More than fifteen years of hands-on IT came before the AI layer. Roles are descr
 <img height="165" src="assets/generated/top-langs.svg" alt="Top languages">
 </p>
 
-<p align="center"><img src="https://streak-stats.demolab.com/?user=xJRJx&hide_border=true&background=12102A&ring=9D8CFF&fire=F2DFA4&currStreakLabel=F2DFA4&sideLabels=ECEBF7&currStreakNum=ECEBF7&sideNums=ECEBF7&dates=A9A6C9&stroke=2A2463" alt="Streak"></p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=midnightghostrides&hide_border=true&background=12102A&ring=9D8CFF&fire=F2DFA4&currStreakLabel=F2DFA4&sideLabels=ECEBF7&currStreakNum=ECEBF7&sideNums=ECEBF7&dates=A9A6C9&stroke=2A2463" alt="Streak"></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg">
