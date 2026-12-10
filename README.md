@@ -12,7 +12,7 @@
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account.
 
@@ -33,6 +33,8 @@ mindmap
       Midnight Ghost EN
       Fantôme de Minuit FR
       Search and metadata
+    Client work
+      Pain et Pinot
     IT background
       Networks and cabling
       System administration
@@ -75,6 +77,29 @@ A bilingual night-ride brand: a ghost on a bicycle rides from one place to anoth
 <b><a href="https://www.youtube.com/@fantomedeminuitvelo">Fantôme de Minuit</a></b> · YouTube, français<br>
 <sub>The French twin channel, cross-linked with the English one.</sub><br>
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img alt="@fantomedeminuitvelo" src="https://img.shields.io/badge/YouTube-%40fantomedeminuitvelo-12102a?style=flat-square&logo=youtube&logoColor=white"></a>
+</td>
+</tr>
+</table>
+
+<h2 id="clients">🍷 Client work</h2>
+
+Websites built for real businesses, end to end.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://painetpinot.fr"><img src="assets/cards/painetpinot-home.jpg" alt="Pain et Pinot" width="100%"></a>
+
+<b><a href="https://painetpinot.fr">Pain et Pinot</a></b> · Georgian restaurant, Nice<br>
+<sub>A full restaurant site in seven languages: story, wine cellar, table booking form and FAQ, built with Next.js and TypeScript.</sub><br>
+<a href="https://painetpinot.fr"><img alt="painetpinot.fr status" src="https://img.shields.io/website?url=https%3A%2F%2Fpainetpinot.fr&label=painetpinot.fr&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <img alt="7 languages" src="https://img.shields.io/badge/languages-FR%20EN%20IT%20RU%20ES%20JA%20ZH-12102a?style=flat-square">
+</td>
+<td width="50%" valign="top">
+<a href="https://painetpinot.fr/menu"><img src="assets/cards/painetpinot-menu.jpg" alt="Pain et Pinot menu" width="100%"></a>
+
+<b><a href="https://painetpinot.fr/menu">La carte</a></b> · menu and wine list<br>
+<sub>Every dish with photo, price and the 14 EU allergens. Installable as an app that works offline, and readable by AI assistants through llms.txt.</sub><br>
+<a href="https://painetpinot.fr/menu"><img alt="menu status" src="https://img.shields.io/website?url=https%3A%2F%2Fpainetpinot.fr%2Fmenu&label=%2Fmenu&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-15-12102a?style=flat-square&logo=nextdotjs&logoColor=white"> <img alt="PWA" src="https://img.shields.io/badge/PWA-offline-12102a?style=flat-square&logo=pwa&logoColor=white">
 </td>
 </tr>
 </table>
@@ -130,7 +155,7 @@ More than fifteen years of hands-on IT came before the AI layer. Roles are descr
 
 <h2 id="stack">🧰 Stack</h2>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=py,js,html,css,nodejs,react,vite,vercel,git,github,windows,ps,ai,figma&perline=7&theme=dark" alt="Stack"></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,ts,js,html,css,nodejs,react,nextjs,tailwind,vite,vercel,git,github,windows,ps,ai,figma&perline=9&theme=dark" alt="Stack"></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/Claude-AI%20agents-9d8cff?style=flat-square&labelColor=12102a&logo=claude&logoColor=white" alt="Claude">
@@ -166,4 +191,4 @@ AI workflow projects, brand work, job offers or collaborations, in English or Fr
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/Regarder-Fant%C3%B4me%20de%20Minuit-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="Fantôme de Minuit"></a>
 </p>
 
-<p align="center"><sub>Status badges check each site live · cards are screenshots of the real site and channel banners · the 3D city and snake rebuild daily from contributions</sub></p>
+<p align="center"><sub>Status badges check each site live · cards are screenshots of the real sites and channel banners · the 3D city and snake rebuild daily from contributions</sub></p>
