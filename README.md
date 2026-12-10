@@ -13,7 +13,7 @@
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Collaborations](#collabs) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account.
 
@@ -34,6 +34,10 @@ mindmap
       Midnight Ghost EN
       Fantôme de Minuit FR
       Search and metadata
+    Collaborations
+      Reges private AI
+      Web design and motion
+      Products
     Video and AI creative
       Thumbnails and end screens
       Shorts and TikTok covers
@@ -107,6 +111,137 @@ Websites built for real businesses, end to end.
 <sub>Every dish with photo, price and the 14 EU allergens. Installable as an app that works offline, and readable by AI assistants through llms.txt.</sub><br>
 <a href="https://painetpinot.fr/menu"><img alt="menu status" src="https://img.shields.io/website?url=https%3A%2F%2Fpainetpinot.fr%2Fmenu&label=%2Fmenu&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-15-12102a?style=flat-square&logo=nextdotjs&logoColor=white"> <img alt="PWA" src="https://img.shields.io/badge/PWA-offline-12102a?style=flat-square&logo=pwa&logoColor=white">
 </td>
+</tr>
+</table>
+
+<h2 id="collabs">🤝 Collaborations with LIKE A KING INC.</h2>
+
+Projects from our joint work with <a href="https://github.com/iboss21">LIKE A KING INC.</a> (New York): private AI, cinematic web and products we run.
+
+<h3 id="reges">🤖 Reges: private AI platform</h3>
+
+A local-first AI OS whose agents ask before they send, post, pay or share anything. Runs on your own PC or your own server.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://regescore.pro"><img src="assets/collab/regescore.jpg" alt="RegesCore" width="100%"></a>
+
+<b><a href="https://regescore.pro">RegesCore</a></b><br>
+<sub>The Reges platform: private AI assistants, automation and dashboards for people and businesses.</sub><br>
+<a href="https://regescore.pro"><img alt="regescore.pro status" src="https://img.shields.io/website?url=https%3A%2F%2Fregescore.pro&label=regescore.pro&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://regescode.com"><img src="assets/collab/regescode.jpg" alt="Reges Code" width="100%"></a>
+
+<b><a href="https://regescode.com">Reges Code</a></b><br>
+<sub>An AI code editor for developers, with licences and automatic updates.</sub><br>
+<a href="https://regescode.com"><img alt="regescode.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fregescode.com&label=regescode.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://regestown.com"><img src="assets/collab/regestown.jpg" alt="Reges Town" width="100%"></a>
+
+<b><a href="https://regestown.com">Reges Town</a></b><br>
+<sub>A living 3D town of AI characters, streamed live around the clock.</sub><br>
+<a href="https://regestown.com"><img alt="regestown.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fregestown.com&label=regestown.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://regesarc.com"><img src="assets/collab/regesarc.jpg" alt="RegesARC" width="100%"></a>
+
+<b><a href="https://regesarc.com">RegesARC</a></b><br>
+<sub>Research: running bigger AI models on everyday 12 GB graphics cards.</sub><br>
+<a href="https://regesarc.com"><img alt="regesarc.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fregesarc.com&label=regesarc.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <a href="https://github.com/iboss21/RegesARC"><img alt="RegesARC repo" src="https://img.shields.io/badge/repo-RegesARC-12102a?style=flat-square&logo=github"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://heymillicent.com"><img src="assets/collab/millicent.jpg" alt="Millicent" width="100%"></a>
+
+<b><a href="https://heymillicent.com">Millicent</a></b><br>
+<sub>An AI community member for Discord servers that chats, helps and plays.</sub><br>
+<a href="https://heymillicent.com"><img alt="heymillicent.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fheymillicent.com&label=heymillicent.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://mylittlebots.com"><img src="assets/collab/mylittlebots.jpg" alt="My Little Bots" width="100%"></a>
+
+<b><a href="https://mylittlebots.com">My Little Bots</a></b><br>
+<sub>Custom AI bot designs.</sub><br>
+<a href="https://mylittlebots.com"><img alt="mylittlebots.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fmylittlebots.com&label=mylittlebots.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+</tr>
+</table>
+
+<h3 id="web">🎨 Web, design and motion</h3>
+
+Cinematic websites, templates and the tools behind them.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://animatedwebs.com"><img src="assets/collab/animatedwebs.jpg" alt="AnimatedWebs" width="100%"></a>
+
+<b><a href="https://animatedwebs.com">AnimatedWebs</a></b><br>
+<sub>Animated, cinematic website templates, plus a Claude Code plugin with 1,200+ templates through MCP.</sub><br>
+<a href="https://animatedwebs.com"><img alt="animatedwebs.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fanimatedwebs.com&label=animatedwebs.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <a href="https://github.com/iboss21/animatedwebs-claude"><img alt="animatedwebs-claude repo" src="https://img.shields.io/badge/repo-animatedwebs--claude-12102a?style=flat-square&logo=github"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://animatedwebs.com/demos/tamada-supra-house/index.html"><img src="assets/collab/tamada.jpg" alt="Georgian supra house demo" width="100%"></a>
+
+<b><a href="https://animatedwebs.com/demos/tamada-supra-house/index.html">Georgian supra house demo</a></b><br>
+<sub>A restaurant template: WebGL particles, menu, booking and hours.</sub><br>
+<a href="https://animatedwebs.com/demos/tamada-supra-house/index.html"><img alt="live%20demo status" src="https://img.shields.io/website?url=https%3A%2F%2Fanimatedwebs.com%2Fdemos%2Ftamada-supra-house%2Findex.html&label=live%20demo&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://likeakinginc.com"><img src="assets/collab/likeakinginc.jpg" alt="LIKE A KING INC." width="100%"></a>
+
+<b><a href="https://likeakinginc.com">LIKE A KING INC.</a></b><br>
+<sub>Web development, hosting and AI for businesses: websites, online ordering, dashboards and apps.</sub><br>
+<a href="https://likeakinginc.com"><img alt="likeakinginc.com status" src="https://img.shields.io/website?url=https%3A%2F%2Flikeakinginc.com&label=likeakinginc.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://davidio.dev"><img src="assets/collab/davidio.jpg" alt="davidio.dev" width="100%"></a>
+
+<b><a href="https://davidio.dev">davidio.dev</a></b><br>
+<sub>A developer studio: web development and AI integrations.</sub><br>
+<a href="https://davidio.dev"><img alt="davidio.dev status" src="https://img.shields.io/website?url=https%3A%2F%2Fdavidio.dev&label=davidio.dev&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+</tr>
+</table>
+
+<h3 id="products">💼 Products</h3>
+
+Software that is run and sold.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://readyseen.com"><img src="assets/collab/readyseen.jpg" alt="ReadySeen" width="100%"></a>
+
+<b><a href="https://readyseen.com">ReadySeen</a></b><br>
+<sub>Patients prepare for doctor visits and book clinics online. Clinics get a ready brief and an inbox.</sub><br>
+<a href="https://readyseen.com"><img alt="readyseen.com status" src="https://img.shields.io/website?url=https%3A%2F%2Freadyseen.com&label=readyseen.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://motion.chvenia.com"><img src="assets/collab/chvenia.jpg" alt="CHVENIA" width="100%"></a>
+
+<b><a href="https://motion.chvenia.com">CHVENIA</a></b><br>
+<sub>A Georgian clothing brand: “Georgia, worn.” The full store at chvenia.com is launching soon.</sub><br>
+<a href="https://motion.chvenia.com"><img alt="motion.chvenia.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fmotion.chvenia.com&label=motion.chvenia.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://creditfixexpert.com"><img src="assets/collab/creditfixexpert.jpg" alt="CreditFixExpert" width="100%"></a>
+
+<b><a href="https://creditfixexpert.com">CreditFixExpert</a></b><br>
+<sub>A credit-repair platform with client accounts and online payments.</sub><br>
+<a href="https://creditfixexpert.com"><img alt="creditfixexpert.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fcreditfixexpert.com&label=creditfixexpert.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
