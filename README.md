@@ -1,6 +1,7 @@
 <p align="center"><img src="assets/hero.svg" alt="Midnight Ghost · AI Workflow Designer · Brand Systems · Creator Ops" width="100%"></p>
 
 <p align="center">
+<a href="https://xjrjx.github.io"><img src="https://img.shields.io/badge/Site-xjrjx.github.io-f2dfa4?style=for-the-badge&labelColor=12102a" alt="Site"></a>
 <a href="https://midnight-ghost.vercel.app"><img src="https://img.shields.io/badge/Portfolio-midnight--ghost.vercel.app-9d8cff?style=for-the-badge&labelColor=12102a" alt="Portfolio"></a>
 <a href="https://www.youtube.com/@midnightghostrides"><img src="https://img.shields.io/badge/YouTube-EN-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube English"></a>
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/YouTube-FR-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube français"></a>
