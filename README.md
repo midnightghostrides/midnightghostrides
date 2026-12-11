@@ -373,9 +373,9 @@ flowchart LR
 
 **AI video lab**
 
-The generators I work with for intros, b-roll, stills and voice. The first full set is done: **Ride 001**, made end to end by the AI agent. Key frames came from Higgsfield, with the channel mascot as the character reference so the ghost always matches the logo. Kling then animated those frames into 1080p shots.
+The generators I work with for intros, b-roll, stills and voice. The first full set is done: **Ride 001**, made end to end by the AI agent. Key frames came from Higgsfield, with the channel mascot as the character reference so the ghost always matches the logo. Kling then animated those frames into 1080p shots, and ElevenLabs scored them with original music and night street sound. [Watch with sound on the live page](https://midnightghostrides.github.io/#lab).
 
-<p align="center"><img src="assets/ai-lab/ride-001-reel.gif" width="560" alt="Ride 001 intro: the Midnight Ghost mascot rides a lilac bicycle down a lamp-lit cobblestone street at midnight, then rides away toward a giant crescent moon"><br><sub><b>Ride 001 · intro reel</b> · 15 s · key frames in Higgsfield, motion in Kling 4.0 (1080p), cut by the agent</sub></p>
+<p align="center"><img src="assets/ai-lab/ride-001-reel.gif" width="560" alt="Ride 001 intro: the Midnight Ghost mascot rides a lilac bicycle down a lamp-lit cobblestone street at midnight, then rides away toward a giant crescent moon"><br><sub><b>Ride 001 · intro reel</b> · 15 s · key frames in Higgsfield, motion in Kling 4.0 (1080p), ElevenLabs music and sound, cut and mixed by the agent</sub></p>
 
 <table align="center"><tr>
 <td align="center" valign="top"><img src="assets/ai-lab/ride-001-short.gif" width="200" alt="Vertical short: the ghost rides toward the camera down a narrow medieval lane and waves"><br><sub>Shorts / TikTok, 9:16</sub></td>
@@ -390,7 +390,7 @@ The generators I work with for intros, b-roll, stills and voice. The first full 
 | **Veo** (Google Flow) | Longer, more realistic generated scenes | 🟢 Account ready |
 | **Midjourney** | Concept stills and mood frames | ⏸️ Later (no free plan) |
 | **CapCut** | Editing, captions, vertical cuts | 🟢 Account ready |
-| **ElevenLabs** | Voice and sound in English and French | 🟢 Ready, commercial licence |
+| **ElevenLabs** | Voice and sound in English and French | ✅ In use: Ride 001 music and night sound (commercial licence) |
 | **Canva** | Thumbnails, covers, avatar templates | ✅ In use |
 
 <h2 id="case-study">🧭 Case study: from brief to live channels</h2>
