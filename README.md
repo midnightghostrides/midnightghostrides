@@ -373,18 +373,20 @@ flowchart LR
 
 **AI video lab**
 
-The generators I work with for intros, b-roll, stills and voice. Every account below is open on a free plan, and Higgsfield is connected to the AI agent, which generates from the terminal. The first piece is in: a Ride 001 key frame made by the agent in Higgsfield, with the channel mascot as the character reference. Its 5-second animated intro is rendering in Kling.
+The generators I work with for intros, b-roll, stills and voice. Every account below is open on a free plan, and Higgsfield is connected to the AI agent, which generates from the terminal. The first piece is in: a Ride 001 key frame made by the agent in Higgsfield, with the channel mascot as the character reference. The first moving test is in too: a 5-second Kling clip made from text alone. Next, the key frame itself gets animated, so the ghost matches the logo exactly.
 
 <p align="center"><img src="assets/ai-lab/ride-001-keyframe.jpg" width="720" alt="AI key frame for Ride 001: the Midnight Ghost mascot riding a lilac bicycle down a cobblestone street at midnight, crescent moon and warm street lamps"><br><sub>Ride 001 key frame · Higgsfield (Nano Banana 2), brand mascot as reference · 1.5 credits</sub></p>
+
+<p align="center"><img src="assets/ai-lab/ride-001-intro-test1.gif" width="480" alt="Five-second AI test clip: a white cartoon ghost rides a bicycle along a moonlit cobblestone street, then smiles at the camera"><br><sub>Ride 001 intro, test 1 · Kling 4.0, text-to-video, 5 s · free-plan render</sub></p>
 
 | Tool | What it is for | Status |
 |---|---|---|
 | **Higgsfield** | Cinematic camera moves and video models in one studio | ✅ In use: key frames by the agent |
-| **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | 🟢 Account ready |
+| **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | ✅ In use: Ride 001 intro test |
 | **Veo** (Google Flow) | Longer, more realistic generated scenes | 🟢 Account ready |
 | **Midjourney** | Concept stills and mood frames | ⏸️ Later (no free plan) |
 | **CapCut** | Editing, captions, vertical cuts | 🟢 Account ready |
-| **ElevenLabs** | Voice and sound in English and French | 🟢 Account ready |
+| **ElevenLabs** | Voice and sound in English and French | 🟢 Ready, commercial licence |
 | **Canva** | Thumbnails, covers, avatar templates | ✅ In use |
 
 <h2 id="case-study">🧭 Case study: from brief to live channels</h2>
