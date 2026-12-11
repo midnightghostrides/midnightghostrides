@@ -373,11 +373,13 @@ flowchart LR
 
 **AI video lab**
 
-The generators I work with for intros, b-roll, stills and voice. Every account below is open on a free plan, and Higgsfield is linked to the AI agent (read-only for now). The first test intro for Ride 001 is rendering in Kling; it lands here once it is reviewed.
+The generators I work with for intros, b-roll, stills and voice. Every account below is open on a free plan, and Higgsfield is connected to the AI agent, which generates from the terminal. The first piece is in: a Ride 001 key frame made by the agent in Higgsfield, with the channel mascot as the character reference. Its 5-second animated intro is rendering in Kling.
+
+<p align="center"><img src="assets/ai-lab/ride-001-keyframe.jpg" width="720" alt="AI key frame for Ride 001: the Midnight Ghost mascot riding a lilac bicycle down a cobblestone street at midnight, crescent moon and warm street lamps"><br><sub>Ride 001 key frame · Higgsfield (Nano Banana 2), brand mascot as reference · 1.5 credits</sub></p>
 
 | Tool | What it is for | Status |
 |---|---|---|
-| **Higgsfield** | Cinematic camera moves and video models in one studio | 🔌 Linked to the agent (read-only) |
+| **Higgsfield** | Cinematic camera moves and video models in one studio | ✅ In use: key frames by the agent |
 | **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | 🟢 Account ready |
 | **Veo** (Google Flow) | Longer, more realistic generated scenes | 🟢 Account ready |
 | **Midjourney** | Concept stills and mood frames | ⏸️ Later (no free plan) |
