@@ -373,16 +373,20 @@ flowchart LR
 
 **AI video lab**
 
-The generators I work with for intros, b-roll, stills and voice. Every account below is open on a free plan, and Higgsfield is connected to the AI agent, which generates from the terminal. The first piece is in: a Ride 001 key frame made by the agent in Higgsfield, with the channel mascot as the character reference. The first moving test is in too: a 5-second Kling clip made from text alone. Next, the key frame itself gets animated, so the ghost matches the logo exactly.
+The generators I work with for intros, b-roll, stills and voice. The first full set is done: **Ride 001**, made end to end by the AI agent. Key frames came from Higgsfield, with the channel mascot as the character reference so the ghost always matches the logo. Kling then animated those frames into 1080p shots.
 
-<p align="center"><img src="assets/ai-lab/ride-001-keyframe.jpg" width="720" alt="AI key frame for Ride 001: the Midnight Ghost mascot riding a lilac bicycle down a cobblestone street at midnight, crescent moon and warm street lamps"><br><sub>Ride 001 key frame · Higgsfield (Nano Banana 2), brand mascot as reference · 1.5 credits</sub></p>
+<p align="center"><img src="assets/ai-lab/ride-001-reel.gif" width="560" alt="Ride 001 intro: the Midnight Ghost mascot rides a lilac bicycle down a lamp-lit cobblestone street at midnight, then rides away toward a giant crescent moon"><br><sub><b>Ride 001 · intro reel</b> · 15 s · key frames in Higgsfield, motion in Kling 4.0 (1080p), cut by the agent</sub></p>
 
-<p align="center"><img src="assets/ai-lab/ride-001-intro-test1.gif" width="480" alt="Five-second AI test clip: a white cartoon ghost rides a bicycle along a moonlit cobblestone street, then smiles at the camera"><br><sub>Ride 001 intro, test 1 · Kling 4.0, text-to-video, 5 s · free-plan render</sub></p>
+<table align="center"><tr>
+<td align="center" valign="top"><img src="assets/ai-lab/ride-001-short.gif" width="200" alt="Vertical short: the ghost rides toward the camera down a narrow medieval lane and waves"><br><sub>Shorts / TikTok, 9:16</sub></td>
+<td align="center" valign="top"><img src="assets/ai-lab/ride-001-bridge.gif" width="380" alt="The ghost waits on its bicycle on a stone bridge at night, city lights shimmering in the river"><br><sub>B-roll · the bridge</sub></td>
+<td align="center" valign="top"><img src="assets/ai-lab/ride-001-keyframe.jpg" width="300" alt="Ride 001 key frame: the mascot on a cobblestone street under a crescent moon"><br><sub>Key frame · Higgsfield</sub></td>
+</tr></table>
 
 | Tool | What it is for | Status |
 |---|---|---|
-| **Higgsfield** | Cinematic camera moves and video models in one studio | ✅ In use: key frames by the agent |
-| **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | ✅ In use: Ride 001 intro test |
+| **Higgsfield** | Cinematic camera moves and video models in one studio | ✅ In use: Ride 001 key frames |
+| **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | ✅ In use: Ride 001 intro, outro, Short, b-roll |
 | **Veo** (Google Flow) | Longer, more realistic generated scenes | 🟢 Account ready |
 | **Midjourney** | Concept stills and mood frames | ⏸️ Later (no free plan) |
 | **CapCut** | Editing, captions, vertical cuts | 🟢 Account ready |
