@@ -10,7 +10,7 @@
 <img src="https://komarev.com/ghpvc/?username=midnightghostrides&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
 </p>
 
-<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;CompTIA+A%2B+certified;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Sora+%C2%B7+Veo;Brand+systems+generated+from+code;Credited+on+Grand+Theft+Auto+VI;15%2B+years+of+hands-on+IT;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
+<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;CompTIA+A%2B+certified;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Luma+%C2%B7+Veo;Brand+systems+generated+from+code;Credited+on+Grand+Theft+Auto+VI;15%2B+years+of+hands-on+IT;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
 
 ## 🗺️ Map
 
@@ -373,16 +373,16 @@ flowchart LR
 
 **AI video lab**
 
-The generators I work with for intros, b-roll, stills and voice. The first AI-made ride sequences are in progress and will land here with Ride 001.
+The generators I work with for intros, b-roll, stills and voice. Every account below is open on a free plan and Higgsfield is wired straight into the AI agent; the first AI-made ride sequences will land here with Ride 001.
 
 | Tool | What it is for | Status |
 |---|---|---|
-| **Higgsfield** | Cinematic camera moves and video models in one studio | 🧪 Exploring |
-| **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | 🧪 Exploring |
-| **Sora** · **Veo** | Longer, more realistic generated scenes | 🧪 Exploring |
-| **Midjourney** | Concept stills and mood frames | 🧪 Exploring |
-| **CapCut** | Editing, captions, vertical cuts | 🧪 Exploring |
-| **ElevenLabs** | Voice and sound in English and French | 🧪 Exploring |
+| **Higgsfield** | Cinematic camera moves and video models in one studio | 🔌 Connected to the agent (MCP) |
+| **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | 🟢 Account ready |
+| **Veo** (Google Flow) | Longer, more realistic generated scenes | 🟢 Account ready |
+| **Midjourney** | Concept stills and mood frames | ⏸️ Later (no free plan) |
+| **CapCut** | Editing, captions, vertical cuts | 🟢 Account ready |
+| **ElevenLabs** | Voice and sound in English and French | 🟢 Account ready |
 | **Canva** | Thumbnails, covers, avatar templates | ✅ In use |
 
 <h2 id="case-study">🧭 Case study: from brief to live channels</h2>
@@ -473,7 +473,7 @@ Thirteen practice areas, from AI engineering down to the cable in the wall. Each
 <img src="https://img.shields.io/badge/Kling-AI%20video-f2dfa4?style=flat-square&labelColor=12102a" alt="Kling">
 <img src="https://img.shields.io/badge/Runway-AI%20video-f2dfa4?style=flat-square&labelColor=12102a" alt="Runway">
 <img src="https://img.shields.io/badge/Luma-AI%20video-f2dfa4?style=flat-square&labelColor=12102a" alt="Luma">
-<img src="https://img.shields.io/badge/Sora-AI%20video-f2dfa4?style=flat-square&labelColor=12102a&logo=openai&logoColor=white" alt="Sora">
+<img src="https://img.shields.io/badge/Google%20Flow-Veo-f2dfa4?style=flat-square&labelColor=12102a&logo=google&logoColor=white" alt="Google Flow (Veo)">
 <img src="https://img.shields.io/badge/Veo-AI%20video-f2dfa4?style=flat-square&labelColor=12102a&logo=google&logoColor=white" alt="Veo">
 <img src="https://img.shields.io/badge/Midjourney-stills-f2dfa4?style=flat-square&labelColor=12102a" alt="Midjourney">
 <img src="https://img.shields.io/badge/CapCut-editing-f2dfa4?style=flat-square&labelColor=12102a" alt="CapCut">
