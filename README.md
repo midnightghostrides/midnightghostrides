@@ -9,13 +9,13 @@
 <img src="https://komarev.com/ghpvc/?username=midnightghostrides&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
 </p>
 
-<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Sora+%C2%B7+Veo;Brand+systems+generated+from+code;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
+<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Sora+%C2%B7+Veo;Brand+systems+generated+from+code;Credited+on+Grand+Theft+Auto+VI;15%2B+years+of+hands-on+IT;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
 
 ## 🗺️ Map
 
 [Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Collaborations](#collabs) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
-**Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account.
+**Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
 
 ```mermaid
 mindmap
@@ -61,6 +61,7 @@ mindmap
     Client work
       Pain et Pinot
     IT background
+      Credited on GTA VI
       Networks and cabling
       System administration
       Game server backends
