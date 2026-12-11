@@ -3,19 +3,20 @@
 <p align="center">
 <a href="https://midnightghostrides.github.io"><img src="https://img.shields.io/badge/Site-midnightghostrides.github.io-f2dfa4?style=for-the-badge&labelColor=12102a" alt="Site"></a>
 <a href="https://midnight-ghost.vercel.app"><img src="https://img.shields.io/badge/Portfolio-midnight--ghost.vercel.app-9d8cff?style=for-the-badge&labelColor=12102a" alt="Portfolio"></a>
+<a href="#experience"><img src="https://img.shields.io/badge/CompTIA-A%2B%20certified-f2dfa4?style=for-the-badge&labelColor=12102a" alt="CompTIA A+ certified"></a>
 <a href="https://www.youtube.com/@midnightghostrides"><img src="https://img.shields.io/badge/YouTube-EN-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube English"></a>
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/YouTube-FR-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube français"></a>
 <a href="https://github.com/midnightghostrides?tab=followers"><img src="https://img.shields.io/github/followers/midnightghostrides?style=for-the-badge&color=9d8cff&labelColor=12102a&logo=github" alt="GitHub followers"></a>
 <img src="https://komarev.com/ghpvc/?username=midnightghostrides&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
 </p>
 
-<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Sora+%C2%B7+Veo;Brand+systems+generated+from+code;Credited+on+Grand+Theft+Auto+VI;15%2B+years+of+hands-on+IT;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
+<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;CompTIA+A%2B+certified;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Sora+%C2%B7+Veo;Brand+systems+generated+from+code;Credited+on+Grand+Theft+Auto+VI;15%2B+years+of+hands-on+IT;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
 
 ## 🗺️ Map
 
 [Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Collaborations](#collabs) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
-**Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
+**Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit a CompTIA A+ certification, more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
 
 ```mermaid
 mindmap
@@ -66,6 +67,7 @@ mindmap
       Cloud security IT support
       CCTV and cabling
     IT background
+      CompTIA A+ certified
       Credited on GTA VI
       Networks and cabling
       System administration
@@ -415,11 +417,13 @@ flowchart LR
 | 3 · Specialist | **AI Workflow+** | ✅ Demonstrated | Python → SVG → PNG in headless Chrome; Canva through its connector; Studio settings by browser automation, checked after save |
 | 4 · Expert | **AI Orchestration** | 🌙 In progress | TikTok in both languages; AI-generated ride sequences; automated thumbnails and overlays per ride |
 
-<sub>Self-assessed pathway, modelled on tiered IT certification ladders. Not issued by CompTIA or any exam body.</sub>
+<sub>Self-assessed pathway, modelled on tiered IT certification ladders. Not issued by CompTIA or any exam body. The CompTIA A+ certification under Experience is separate and real.</sub>
 
 <h2 id="experience">💼 Experience</h2>
 
 More than fifteen years of hands-on IT came before the AI layer. Roles are described by the work done.
+
+> **🅰️ CompTIA A+ certified** · the foundation under everything else: PC and mobile hardware, operating systems, networking, virtualisation and cloud basics, troubleshooting, security and operational procedures.
 
 | Area | Role | What I did |
 |---|---|---|
@@ -446,7 +450,7 @@ Thirteen practice areas, from AI engineering down to the cable in the wall. Each
 | 06 | 🎧 **AI Music, Voice & Audio** | Generative music and voice pipelines for products and video. | 🧪 Exploring, nothing published yet |
 | 07 | 🛡️ **Cybersecurity & Risk Management** | Security monitoring, hardening and risk-aware AI workflows. | Network and security monitoring work; security headers on every site. |
 | 08 | ☁️ **Cloud Infrastructure & Managed Services** | Cloud deployments, databases and servers kept online and observable. | Production sites on Vercel with Postgres; server and IIS administration. |
-| 09 | 🧑‍💻 **IT Outsourcing & Managed Support** | Running a company’s IT: support, systems, policy, vendors and budgets. | System administration, IT policy and contractor management. |
+| 09 | 🧑‍💻 **IT Outsourcing & Managed Support** | Running a company’s IT: support, systems, policy, vendors and budgets. | CompTIA A+ certified; system administration, IT policy and contractor management. |
 | 10 | 📹 **CCTV & Surveillance Integration** | IP camera systems, access control and remote viewing tied into the network. | CCTV, IP cameras, card readers and intercoms installed in the field. |
 | 11 | 🔌 **Structured Cabling & Network Installation** | Cat5/Cat6 and fibre, LAN and Wi-Fi, patch panels, every run tested. | Cabling for new commercial buildings. |
 | 12 | 🧪 **Research & Development** | Agents, tools and prototypes tried in the open before they reach a client. | Public experiments on GitHub. |
