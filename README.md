@@ -438,19 +438,19 @@ Thirteen practice areas, from AI engineering down to the cable in the wall. Each
 
 | # | Area | What it covers | Backed by |
 |---|---|---|---|
-| 01 | 🤖 **Intelligent Systems & AI Engineering** | AI models and agents built into real workflows: governed, reviewed by a human and measured. | the Midnight Ghost brand, built by AI agents through MCP tools. |
-| 02 | 🧱 **Digital Platforms & Product Engineering** | Modern platforms designed for speed, accessibility and easy upkeep. | a restaurant platform with bookings, an owner board and invoices. |
-| 03 | 🌐 **Web Development** | Fast, accessible, search-ready sites in several languages, handed over with documentation. | this bilingual site, with hreflang, JSON-LD and llms.txt. |
-| 04 | 📱 **Application Development** | Web applications, from internal tools to customer-facing products. | a booking system with guest self-service and PDF invoices. |
+| 01 | 🤖 **Intelligent Systems & AI Engineering** | AI models and agents built into real workflows: governed, reviewed by a human and measured. | The Midnight Ghost brand, built by AI agents through MCP tools. |
+| 02 | 🧱 **Digital Platforms & Product Engineering** | Modern platforms designed for speed, accessibility and easy upkeep. | A restaurant platform with bookings, an owner board and invoices. |
+| 03 | 🌐 **Web Development** | Fast, accessible, search-ready sites in several languages, handed over with documentation. | The bilingual portfolio site, with hreflang, JSON-LD and llms.txt. |
+| 04 | 📱 **Application Development** | Web applications, from internal tools to customer-facing products. | A booking system with guest self-service and PDF invoices. |
 | 05 | 🎮 **Game Development** | Multiplayer server frameworks, gameplay systems and live operations. | FiveM roleplay servers and a Grand Theft Auto VI credit. |
 | 06 | 🎧 **AI Music, Voice & Audio** | Generative music and voice pipelines for products and video. | 🧪 Exploring, nothing published yet |
-| 07 | 🛡️ **Cybersecurity & Risk Management** | Security monitoring, hardening and risk-aware AI workflows. | network and security monitoring work; security headers on every site. |
-| 08 | ☁️ **Cloud Infrastructure & Managed Services** | Cloud deployments, databases and servers kept online and observable. | production sites on Vercel with Postgres; server and IIS administration. |
-| 09 | 🧑‍💻 **IT Outsourcing & Managed Support** | Running a company’s IT: support, systems, policy, vendors and budgets. | system administration, IT policy and contractor management. |
+| 07 | 🛡️ **Cybersecurity & Risk Management** | Security monitoring, hardening and risk-aware AI workflows. | Network and security monitoring work; security headers on every site. |
+| 08 | ☁️ **Cloud Infrastructure & Managed Services** | Cloud deployments, databases and servers kept online and observable. | Production sites on Vercel with Postgres; server and IIS administration. |
+| 09 | 🧑‍💻 **IT Outsourcing & Managed Support** | Running a company’s IT: support, systems, policy, vendors and budgets. | System administration, IT policy and contractor management. |
 | 10 | 📹 **CCTV & Surveillance Integration** | IP camera systems, access control and remote viewing tied into the network. | CCTV, IP cameras, card readers and intercoms installed in the field. |
-| 11 | 🔌 **Structured Cabling & Network Installation** | Cat5/Cat6 and fibre, LAN and Wi-Fi, patch panels, every run tested. | cabling for new commercial buildings. |
-| 12 | 🧪 **Research & Development** | Agents, tools and prototypes tried in the open before they reach a client. | public experiments on GitHub. |
-| 13 | 🧭 **Business & Technology Advisory** | Vendor-neutral advice on roadmaps, requirements and budgets. | system requirements, costs and timelines agreed with managers. |
+| 11 | 🔌 **Structured Cabling & Network Installation** | Cat5/Cat6 and fibre, LAN and Wi-Fi, patch panels, every run tested. | Cabling for new commercial buildings. |
+| 12 | 🧪 **Research & Development** | Agents, tools and prototypes tried in the open before they reach a client. | Public experiments on GitHub. |
+| 13 | 🧭 **Business & Technology Advisory** | Vendor-neutral advice on roadmaps, requirements and budgets. | System requirements, costs and timelines agreed with managers. |
 
 <h2 id="stack">🧰 Stack</h2>
 
