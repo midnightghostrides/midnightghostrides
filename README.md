@@ -373,11 +373,11 @@ flowchart LR
 
 **AI video lab**
 
-The generators I work with for intros, b-roll, stills and voice. Every account below is open on a free plan and Higgsfield is wired straight into the AI agent; the first AI-made ride sequences will land here with Ride 001.
+The generators I work with for intros, b-roll, stills and voice. Every account below is open on a free plan, and Higgsfield is linked to the AI agent (read-only for now). The first test intro for Ride 001 is rendering in Kling; it lands here once it is reviewed.
 
 | Tool | What it is for | Status |
 |---|---|---|
-| **Higgsfield** | Cinematic camera moves and video models in one studio | 🔌 Connected to the agent (MCP) |
+| **Higgsfield** | Cinematic camera moves and video models in one studio | 🔌 Linked to the agent (read-only) |
 | **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | 🟢 Account ready |
 | **Veo** (Google Flow) | Longer, more realistic generated scenes | 🟢 Account ready |
 | **Midjourney** | Concept stills and mood frames | ⏸️ Later (no free plan) |
