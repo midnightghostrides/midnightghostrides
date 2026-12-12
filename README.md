@@ -114,6 +114,45 @@ A bilingual night-ride brand: a ghost on a bicycle rides from one place to anoth
 </tr>
 </table>
 
+<h3>🎬 Ride 001 · the first ride</h3>
+
+The first episode, made end to end by the AI agent and then rebuilt in 3D: from a flat logo to a ghost that really pedals.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://midnightghostrides.github.io/#lab"><img src="assets/cards/lab-evolution.gif" alt="Ride 001 before and after: the flat 2D ghost on a tube-drawn bike next to the 3D ghost seated on a detailed lilac bicycle" width="100%"></a>
+
+<b><a href="https://midnightghostrides.github.io/#lab">Evolution</a></b> · v1 → v2<br>
+<sub>Same street shot twice. v1 kept the logo flat; v2 is a full 3D render with a real bike, contact shadows and volumetric light.</sub><br>
+<a href="https://midnightghostrides.github.io/#lab"><img alt="v1 2D" src="https://img.shields.io/badge/v1-2D-555?style=flat-square"></a> <a href="https://midnightghostrides.github.io/#lab"><img alt="v2 3D" src="https://img.shields.io/badge/v2-3D-9d8cff?style=flat-square"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://midnightghostrides.github.io/#lab"><img src="assets/cards/lab-thumb.jpg" alt="Ride 001 thumbnail: the 3D ghost on a lilac bicycle on a moonlit cobblestone street" width="100%"></a>
+
+<b><a href="https://midnightghostrides.github.io/#lab">3D reel</a></b> · 18 s, sound on<br>
+<sub>Clock tower, lamp-lit street, stone bridge, hill under the moon. Key frames in Nano Banana 3, motion in Kling 4.0.</sub><br>
+<a href="https://midnightghostrides.github.io/#lab"><img alt="Pages watch" src="https://img.shields.io/badge/Pages-watch-9d8cff?style=flat-square&logo=github"></a> <a href="https://midnight-ghost.vercel.app/#lab"><img alt="portfolio AI video lab" src="https://img.shields.io/badge/portfolio-AI video lab-12102a?style=flat-square"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://midnightghostrides.github.io/#lab"><img src="assets/cards/lab-short.gif" alt="Ride 001 vertical Short: the ghost rides toward the camera down a lantern-lit lane" width="100%"></a>
+
+<b><a href="https://midnightghostrides.github.io/#lab">Short</a></b> · 9:16<br>
+<sub>Vertical cut for YouTube Shorts: the ghost rides toward the camera down a narrow lantern-lit lane.</sub><br>
+<img alt="YouTube Shorts" src="https://img.shields.io/badge/YouTube-Shorts-12102a?style=flat-square&logo=youtube&logoColor=white">
+</td>
+<td width="50%" valign="top">
+<a href="#video"><img src="assets/ai-lab/ride-001-ride.gif" alt="Ride 001 b-roll: side tracking shot of the ghost pedalling along a wet cobblestone street" width="100%"></a>
+
+<b><a href="#video">B-roll</a></b> · the ride<br>
+<sub>Side tracking shot: pedalling, spinning spokes, shadows moving across wet cobblestones. Music and night sounds by ElevenLabs.</sub><br>
+<a href="#video"><img alt="28 key frames 5 clips" src="https://img.shields.io/badge/28 key frames-5 clips-9d8cff?style=flat-square"></a>
+</td>
+</tr>
+</table>
+
 <h2 id="clients">🍷 Client work</h2>
 
 Websites built for real businesses, end to end.
