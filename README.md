@@ -373,20 +373,20 @@ flowchart LR
 
 **AI video lab**
 
-The generators I work with for intros, b-roll, stills and voice. The first full set is done: **Ride 001**, made end to end by the AI agent. Key frames came from Higgsfield, with the channel mascot as the character reference so the ghost always matches the logo. Kling then animated those frames into 1080p shots, and ElevenLabs scored them with original music and night street sound. [Watch with sound on the live page](https://midnightghostrides.github.io/#lab).
+The generators I work with for intros, b-roll, stills and voice. The first full set is done: **Ride 001**, made end to end by the AI agent and rebuilt in a second pass as a full 3D render. Key frames came from Nano Banana 3, with the channel mascot as the character reference so the ghost always matches the logo, plus a detailed bike, soft shadows and volumetric light. Kling 4.0 then animated them, and ElevenLabs scored them with original music and night street sound. [Watch with sound on the live page](https://midnightghostrides.github.io/#lab).
 
-<p align="center"><img src="assets/ai-lab/ride-001-reel.gif" width="560" alt="Ride 001 intro: the Midnight Ghost mascot rides a lilac bicycle down a lamp-lit cobblestone street at midnight, then rides away toward a giant crescent moon"><br><sub><b>Ride 001 · intro reel</b> · 15 s · key frames in Higgsfield, motion in Kling 4.0 (1080p), ElevenLabs music and sound, cut and mixed by the agent</sub></p>
+<p align="center"><img src="assets/ai-lab/ride-001-reel.gif" width="560" alt="Ride 001 reel in 3D: the Midnight Ghost mascot waits in a town square under a clock at midnight, rides down a lamp-lit cobblestone street, crosses a stone bridge over a river, then rides up a hill toward a full moon"><br><sub><b>Ride 001 · reel</b> · 18 s · 3D key frames in Nano Banana 3, motion in Kling 4.0, ElevenLabs music and sound, cut, upscaled to 1080p and mixed by the agent</sub></p>
 
 <table align="center"><tr>
-<td align="center" valign="top"><img src="assets/ai-lab/ride-001-short.gif" width="200" alt="Vertical short: the ghost rides toward the camera down a narrow medieval lane and waves"><br><sub>Shorts / TikTok, 9:16</sub></td>
-<td align="center" valign="top"><img src="assets/ai-lab/ride-001-bridge.gif" width="380" alt="The ghost waits on its bicycle on a stone bridge at night, city lights shimmering in the river"><br><sub>B-roll · the bridge</sub></td>
-<td align="center" valign="top"><img src="assets/ai-lab/ride-001-keyframe.jpg" width="300" alt="Ride 001 key frame: the mascot on a cobblestone street under a crescent moon"><br><sub>Key frame · Higgsfield</sub></td>
+<td align="center" valign="top"><img src="assets/ai-lab/ride-001-short.gif" width="200" alt="Vertical short: the ghost rides its bicycle toward the camera down a narrow lantern-lit lane"><br><sub>Shorts / TikTok, 9:16</sub></td>
+<td align="center" valign="top"><img src="assets/ai-lab/ride-001-ride.gif" width="380" alt="Side tracking shot: the ghost pedals a detailed lilac bicycle along a wet cobblestone street, wheels spinning, lanterns sliding past"><br><sub>B-roll · the ride</sub></td>
+<td align="center" valign="top"><img src="assets/ai-lab/ride-001-keyframe.jpg" width="300" alt="Ride 001 thumbnail: the ghost rides toward the camera, headlight glowing, crescent moon behind"><br><sub>Thumbnail · Nano Banana 3</sub></td>
 </tr></table>
 
 | Tool | What it is for | Status |
 |---|---|---|
-| **Higgsfield** | Cinematic camera moves and video models in one studio | ✅ In use: Ride 001 key frames |
-| **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | ✅ In use: Ride 001 intro, outro, Short, b-roll |
+| **Higgsfield** | Cinematic camera moves and video models in one studio | ✅ In use: Ride 001 v1 key frames |
+| **Kling** · **Runway** · **Luma** | Image-to-video and text-to-video shots, b-roll | ✅ In use: Ride 001 3D reel, Short, b-roll |
 | **Veo** (Google Flow) | Longer, more realistic generated scenes | 🟢 Account ready |
 | **Midjourney** | Concept stills and mood frames | ⏸️ Later (no free plan) |
 | **CapCut** | Editing, captions, vertical cuts | 🟢 Account ready |
