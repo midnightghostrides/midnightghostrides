@@ -14,7 +14,7 @@
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Collaborations](#collabs) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit a CompTIA A+ certification, more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
 
@@ -128,20 +128,20 @@ The first episode, made end to end by the AI agent and then rebuilt in 3D: from 
 <a href="https://midnightghostrides.github.io/#lab"><img alt="v1 2D" src="https://img.shields.io/badge/v1-2D-555?style=flat-square"></a> <a href="https://midnightghostrides.github.io/#lab"><img alt="v2 3D" src="https://img.shields.io/badge/v2-3D-9d8cff?style=flat-square"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://midnightghostrides.github.io/#lab"><img src="assets/cards/lab-thumb.jpg" alt="Ride 001 thumbnail: the 3D ghost on a lilac bicycle on a moonlit cobblestone street" width="100%"></a>
+<a href="https://youtu.be/MgLYs-yUzJ4"><img src="assets/cards/lab-thumb.jpg" alt="Ride 001 thumbnail: the 3D ghost on a lilac bicycle on a moonlit cobblestone street" width="100%"></a>
 
-<b><a href="https://midnightghostrides.github.io/#lab">3D reel</a></b> · 18 s, sound on<br>
+<b><a href="https://youtu.be/MgLYs-yUzJ4">3D reel</a></b> · 18 s, sound on<br>
 <sub>Clock tower, lamp-lit street, stone bridge, hill under the moon. Key frames in Nano Banana 3, motion in Kling 4.0.</sub><br>
-<a href="https://midnightghostrides.github.io/#lab"><img alt="Pages watch" src="https://img.shields.io/badge/Pages-watch-9d8cff?style=flat-square&logo=github"></a> <a href="https://midnight-ghost.vercel.app/#lab"><img alt="portfolio AI video lab" src="https://img.shields.io/badge/portfolio-AI video lab-12102a?style=flat-square"></a>
+<a href="https://youtu.be/MgLYs-yUzJ4"><img alt="YouTube EN" src="https://img.shields.io/badge/YouTube-EN-12102a?style=flat-square&logo=youtube&logoColor=white"></a> <a href="https://youtu.be/ZVb57VRl28A"><img alt="YouTube FR" src="https://img.shields.io/badge/YouTube-FR-12102a?style=flat-square&logo=youtube&logoColor=white"></a> <a href="https://midnightghostrides.github.io/#lab"><img alt="Pages watch" src="https://img.shields.io/badge/Pages-watch-9d8cff?style=flat-square&logo=github"></a> <a href="https://midnight-ghost.vercel.app/#lab"><img alt="portfolio AI video lab" src="https://img.shields.io/badge/portfolio-AI video lab-12102a?style=flat-square"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://midnightghostrides.github.io/#lab"><img src="assets/cards/lab-short.gif" alt="Ride 001 vertical Short: the ghost rides toward the camera down a lantern-lit lane" width="100%"></a>
+<a href="https://youtube.com/shorts/B7PpWUHScnY"><img src="assets/cards/lab-short.gif" alt="Ride 001 vertical Short: the ghost rides toward the camera down a lantern-lit lane" width="100%"></a>
 
-<b><a href="https://midnightghostrides.github.io/#lab">Short</a></b> · 9:16<br>
+<b><a href="https://youtube.com/shorts/B7PpWUHScnY">Short</a></b> · 9:16<br>
 <sub>Vertical cut for YouTube Shorts: the ghost rides toward the camera down a narrow lantern-lit lane.</sub><br>
-<img alt="YouTube Shorts" src="https://img.shields.io/badge/YouTube-Shorts-12102a?style=flat-square&logo=youtube&logoColor=white">
+<a href="https://youtube.com/shorts/B7PpWUHScnY"><img alt="Shorts EN" src="https://img.shields.io/badge/Shorts-EN-12102a?style=flat-square&logo=youtube&logoColor=white"></a> <a href="https://youtube.com/shorts/Bu7l-pkrgzM"><img alt="Shorts FR" src="https://img.shields.io/badge/Shorts-FR-12102a?style=flat-square&logo=youtube&logoColor=white"></a>
 </td>
 <td width="50%" valign="top">
 <a href="#video"><img src="assets/ai-lab/ride-001-ride.gif" alt="Ride 001 b-roll: side tracking shot of the ghost pedalling along a wet cobblestone street" width="100%"></a>
@@ -307,6 +307,57 @@ Software that is run and sold.
 </tr>
 </table>
 
+<h3 id="roleplay">🎮 Roleplay and game servers</h3>
+
+Frameworks, scripts and communities for RedM and FiveM.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.lxrcore.com"><img src="assets/collab/lxrcore.jpg" alt="LXRCore" width="100%"></a>
+
+<b><a href="https://www.lxrcore.com">LXRCore</a></b><br>
+<sub>A modular, fast RedM roleplay framework, with farming, hunting, police and economy modules.</sub><br>
+<a href="https://www.lxrcore.com"><img alt="lxrcore.com status" src="https://img.shields.io/website?url=https%3A%2F%2Fwww.lxrcore.com&label=lxrcore.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://wolves.land"><img src="assets/collab/wolves.jpg" alt="The Land of Wolves" width="100%"></a>
+
+<b><a href="https://wolves.land">The Land of Wolves</a></b><br>
+<sub>A roleplay community: website, server and systems.</sub><br>
+<a href="https://wolves.land"><img alt="wolves.land status" src="https://img.shields.io/website?url=https%3A%2F%2Fwolves.land&label=wolves.land&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://theluxempire.com"><img src="assets/collab/luxempire.jpg" alt="The Lux Empire" width="100%"></a>
+
+<b><a href="https://theluxempire.com">The Lux Empire</a></b><br>
+<sub>A roleplay community: website, server and systems.</sub><br>
+<a href="https://theluxempire.com"><img alt="theluxempire.com status" src="https://img.shields.io/website?url=https%3A%2F%2Ftheluxempire.com&label=theluxempire.com&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+<details>
+<summary><b>LXR scripts for RedM and FiveM</b> (open source)</summary>
+
+[`LXRCore-Police-System`](https://github.com/iboss21/LXRCore-Police-System) [`lxr-mdt`](https://github.com/iboss21/lxr-mdt) [`lxr-tattoos`](https://github.com/iboss21/lxr-tattoos) [`lxr-whitelist`](https://github.com/iboss21/lxr-whitelist) [`lxr-pedscale`](https://github.com/iboss21/lxr-pedscale) [`lxr-fight`](https://github.com/iboss21/lxr-fight) [`lxr-drag`](https://github.com/iboss21/lxr-drag) [`lxr-voicerange`](https://github.com/iboss21/lxr-voicerange) [`lxr-spirits`](https://github.com/iboss21/lxr-spirits) [`lxr-minigames`](https://github.com/iboss21/lxr-minigames) [`lxr-doorhash`](https://github.com/iboss21/lxr-doorhash) [`lx-inventory`](https://github.com/iboss21/lx-inventory) [`RedM-Server-Economic-System-Structure`](https://github.com/iboss21/RedM-Server-Economic-System-Structure)
+
+</details>
+
+<h3 id="open-source">🧪 Open source</h3>
+
+| Repo | What it does |
+|---|---|
+| [**RegesMoE**](https://github.com/iboss21/RegesMoE) | Run RegesCore models on a normal PC: one installer, a local OpenAI/Anthropic-compatible API |
+| [**regescore-benchmark**](https://github.com/iboss21/regescore-benchmark) | Benchmark your local LLMs |
+| [**gguf-editor**](https://github.com/iboss21/gguf-editor) | Inspect and edit GGUF model files |
+| [**llm-trainer**](https://github.com/iboss21/llm-trainer) | Local single- and multi-GPU GGUF manager |
+| [**claude-lmstudio**](https://github.com/iboss21/claude-lmstudio) | Connection and API-error fixes for Claude with LM Studio |
+| [**git-pr-extractor**](https://github.com/iboss21/git-pr-extractor) | Extract, upload and download GitHub PRs from a Windows UI |
+
 <h2 id="capabilities">🧩 Capabilities</h2>
 
 What a business site needs beyond the design, each backed by a live project.
@@ -414,7 +465,7 @@ flowchart LR
 
 The generators I work with for intros, b-roll, stills and voice. The first full set is done: **Ride 001**, made end to end by the AI agent and rebuilt in a second pass as a full 3D render. Key frames came from Nano Banana 3, with the channel mascot as the character reference so the ghost always matches the logo, plus a detailed bike, soft shadows and volumetric light. Kling 4.0 then animated them, and ElevenLabs scored them with original music and night street sound. [Watch with sound on the live page](https://midnightghostrides.github.io/#lab).
 
-<p align="center"><img src="assets/ai-lab/ride-001-reel.gif" width="560" alt="Ride 001 reel in 3D: the Midnight Ghost mascot waits in a town square under a clock at midnight, rides down a lamp-lit cobblestone street, crosses a stone bridge over a river, then rides up a hill toward a full moon"><br><sub><b>Ride 001 · reel</b> · 18 s · 3D key frames in Nano Banana 3, motion in Kling 4.0, ElevenLabs music and sound, cut, upscaled to 1080p and mixed by the agent</sub></p>
+<p align="center"><img src="assets/ai-lab/ride-001-reel.gif" width="560" alt="Ride 001 reel in 3D: the Midnight Ghost mascot waits in a town square under a clock at midnight, rides down a lamp-lit cobblestone street, crosses a stone bridge over a river, then rides up a hill toward a full moon"><br><sub><b>Ride 001 · reel</b> · 18 s · 3D key frames in Nano Banana 3, motion in Kling 4.0, ElevenLabs music and sound, cut, upscaled to 1080p and mixed by the agent<br>▶️ Watch on YouTube: <a href="https://youtu.be/MgLYs-yUzJ4">reel (EN)</a> · <a href="https://youtube.com/shorts/B7PpWUHScnY">Short (EN)</a> · <a href="https://youtu.be/ZVb57VRl28A">reel (FR)</a> · <a href="https://youtube.com/shorts/Bu7l-pkrgzM">Short (FR)</a></sub></p>
 
 <table align="center"><tr>
 <td align="center" valign="top"><img src="assets/ai-lab/ride-001-short.gif" width="200" alt="Vertical short: the ghost rides its bicycle toward the camera down a narrow lantern-lit lane"><br><sub>Shorts / TikTok, 9:16</sub></td>
