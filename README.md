@@ -6,6 +6,7 @@
 <a href="#experience"><img src="https://img.shields.io/badge/CompTIA-A%2B%20certified-f2dfa4?style=for-the-badge&labelColor=12102a" alt="CompTIA A+ certified"></a>
 <a href="https://www.youtube.com/@midnightghostrides"><img src="https://img.shields.io/badge/YouTube-EN-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube English"></a>
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/YouTube-FR-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube français"></a>
+<a href="https://www.tiktok.com/@midnightghostrides"><img src="https://img.shields.io/badge/TikTok-@midnightghostrides-12102a?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
 <a href="https://github.com/midnightghostrides?tab=followers"><img src="https://img.shields.io/github/followers/midnightghostrides?style=for-the-badge&color=9d8cff&labelColor=12102a&logo=github" alt="GitHub followers"></a>
 <img src="https://komarev.com/ghpvc/?username=midnightghostrides&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
 </p>
