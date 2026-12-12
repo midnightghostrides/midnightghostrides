@@ -15,7 +15,7 @@
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Client work](#clients) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Social](#social) · [Client work](#clients) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit a CompTIA A+ certification, more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
 
@@ -150,6 +150,45 @@ The first episode, made end to end by the AI agent and then rebuilt in 3D: from 
 <b><a href="#video">B-roll</a></b> · the ride<br>
 <sub>Side tracking shot: pedalling, spinning spokes, shadows moving across wet cobblestones. Music and night sounds by ElevenLabs.</sub><br>
 <a href="#video"><img alt="28 key frames 5 clips" src="https://img.shields.io/badge/28 key frames-5 clips-9d8cff?style=flat-square"></a>
+</td>
+</tr>
+</table>
+
+<h2 id="social">📱 Social media</h2>
+
+Where the ghost rides: long rides on YouTube, short clips on TikTok, and soon Instagram. Same handle everywhere: <b>@midnightghostrides</b>.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.youtube.com/@midnightghostrides"><img src="assets/cards/youtube-en.jpg" alt="Midnight Ghost on YouTube" width="100%"></a>
+
+<b><a href="https://www.youtube.com/@midnightghostrides">YouTube</a></b> · English<br>
+<sub>Full night rides and 3D reels. Ride 001 is live.</sub><br>
+<a href="https://www.youtube.com/@midnightghostrides"><img alt="@midnightghostrides subscribers" src="https://img.shields.io/youtube/channel/subscribers/UCPkNunCwBZ8-Z-YOM8fOOZg?style=flat-square&label=@midnightghostrides&logo=youtube&logoColor=white&color=9d8cff&labelColor=12102a"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="assets/cards/youtube-fr.jpg" alt="Fantôme de Minuit sur YouTube" width="100%"></a>
+
+<b><a href="https://www.youtube.com/@fantomedeminuitvelo">YouTube</a></b> · français<br>
+<sub>The French twin channel: Fantôme de Minuit.</sub><br>
+<a href="https://www.youtube.com/@fantomedeminuitvelo"><img alt="@fantomedeminuitvelo subscribers" src="https://img.shields.io/youtube/channel/subscribers/UCoLI2v_13e6HGpb4DiY7BUg?style=flat-square&label=@fantomedeminuitvelo&logo=youtube&logoColor=white&color=9d8cff&labelColor=12102a"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.tiktok.com/@midnightghostrides"><img src="assets/cards/social-tiktok.jpg" alt="Midnight Ghost on TikTok" width="100%"></a>
+
+<b><a href="https://www.tiktok.com/@midnightghostrides">TikTok</a></b> · vertical<br>
+<sub>Short vertical rides and 3D clips, AI-labelled.</sub><br>
+<a href="https://www.tiktok.com/@midnightghostrides"><img alt="TikTok @midnightghostrides" src="https://img.shields.io/badge/TikTok-@midnightghostrides-12102a?style=flat-square&logo=tiktok&logoColor=white"></a>
+</td>
+<td width="50%" valign="top">
+<a href="#social"><img src="assets/cards/social-instagram.jpg" alt="Midnight Ghost on Instagram, coming soon" width="100%"></a>
+
+<b><a href="#social">Instagram</a></b> · coming soon<br>
+<sub>Reels and behind-the-scenes carousels. Launching soon.</sub><br>
+<img alt="Instagram coming soon" src="https://img.shields.io/badge/Instagram-coming%20soon-555?style=flat-square&logo=instagram&logoColor=white">
 </td>
 </tr>
 </table>
