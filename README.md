@@ -15,7 +15,7 @@
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Social](#social) · [Client work](#clients) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Game](#game) · [Social](#social) · [Client work](#clients) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit a CompTIA A+ certification, more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
 
@@ -150,6 +150,31 @@ The first episode, made end to end by the AI agent and then rebuilt in 3D: from 
 <b><a href="#video">B-roll</a></b> · the ride<br>
 <sub>Side tracking shot: pedalling, spinning spokes, shadows moving across wet cobblestones. Music and night sounds by ElevenLabs.</sub><br>
 <a href="#video"><img alt="28 key frames 5 clips" src="https://img.shields.io/badge/28 key frames-5 clips-9d8cff?style=flat-square"></a>
+</td>
+</tr>
+</table>
+
+<h2 id="game">🎮 Midnight Ghost Ride · the game</h2>
+
+An endless night ride you can play in the browser. It was built end to end with an AI agent: one HTML file, with the art and synth sound drawn in code and no libraries. Jump the barriers, duck the bats and drones, and every 500 points you hit ghost mode.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://midnight-ghost.vercel.app/ride/"><img src="assets/cards/game-cover.jpg" alt="Midnight Ghost Ride title screen" width="100%"></a>
+
+<b><a href="https://midnight-ghost.vercel.app/ride/">▶ Play now</a></b> · desktop and phone<br>
+<sub>Space / ↑ jump · ↓ duck · phone: tap to jump, swipe down to duck</sub><br>
+<a href="https://midnight-ghost.vercel.app/ride/"><img alt="Play on Vercel" src="https://img.shields.io/badge/Play-Vercel-00f0ff?style=flat-square&logo=vercel&logoColor=white&labelColor=12102a"></a>
+<a href="https://midnightghostrides.github.io/ride/"><img alt="Play on GitHub Pages" src="https://img.shields.io/badge/Play-GitHub%20Pages-6b2fd1?style=flat-square&logo=github&logoColor=white&labelColor=12102a"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://midnight-ghost.vercel.app/ride/"><img src="assets/cards/game-play.gif" alt="Midnight Ghost Ride gameplay" width="100%"></a>
+
+<b>Gameplay</b> · 16-bit neon pixel art<br>
+<sub>Canvas + vanilla JS · parallax city · Web Audio synthwave · high score saved</sub><br>
+<img alt="HTML5 Canvas" src="https://img.shields.io/badge/HTML5-Canvas-ff3860?style=flat-square&logo=html5&logoColor=white&labelColor=12102a">
+<img alt="No libraries" src="https://img.shields.io/badge/libraries-0-e8faff?style=flat-square&labelColor=12102a">
 </td>
 </tr>
 </table>
