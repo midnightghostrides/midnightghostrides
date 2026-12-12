@@ -383,6 +383,25 @@ The generators I work with for intros, b-roll, stills and voice. The first full 
 <td align="center" valign="top"><img src="assets/ai-lab/ride-001-keyframe.jpg" width="300" alt="Ride 001 thumbnail: the ghost rides toward the camera, headlight glowing, crescent moon behind"><br><sub>Thumbnail · Nano Banana 3</sub></td>
 </tr></table>
 
+<h3 align="center">🌗 How Ride 001 evolved: from a flat logo to a 3D ride</h3>
+
+<p align="center"><img src="assets/ai-lab/evolution/before-after.gif" width="720" alt="Before and after: on the left the first version, a flat 2D ghost on a tube-drawn bike; on the right the 3D version, a cloth ghost seated on a detailed lilac bicycle with spokes, tyres and soft shadows"><br><sub><b>Before · after</b>: the same street shot in v1 and in v2</sub></p>
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="33%"><img src="assets/ai-lab/evolution/1-mascot.jpg" width="240" alt="Stage 1: the flat vector mascot, a ghost on a lilac bike"><br><sub><b>1 · Mascot</b><br>Flat vector logo, the character reference</sub></td>
+<td align="center" valign="top" width="33%"><img src="assets/ai-lab/evolution/2-v1-keyframe.jpg" width="240" alt="Stage 2: first AI key frame, the flat ghost placed in a night street"><br><sub><b>2 · v1 key frame</b><br>Higgsfield: the logo dropped into a scene, still flat</sub></td>
+<td align="center" valign="top" width="33%"><img src="assets/ai-lab/evolution/3-v1-motion.gif" width="240" alt="Stage 3: first animation, the flat ghost glides down the street"><br><sub><b>3 · v1 motion</b><br>Kling: it moves, but the bike has no spokes, pedals or chain</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><img src="assets/ai-lab/evolution/4-v2-first-3d.jpg" width="240" alt="Stage 4: first 3D attempt, a real bicycle but the ghost floats above the saddle"><br><sub><b>4 · First 3D pass</b><br>Nano Banana 3: a real bike, but the ghost floats</sub></td>
+<td align="center" valign="top" width="33%"><img src="assets/ai-lab/evolution/5-v2-keyframe.jpg" width="240" alt="Stage 5: refined 3D key frame, the ghost seated on the saddle with soft shadows and headlight beam"><br><sub><b>5 · Refined key frame</b><br>Seated on the saddle, contact shadows, volumetric light</sub></td>
+<td align="center" valign="top" width="33%"><img src="assets/ai-lab/evolution/6-v2-motion.gif" width="240" alt="Stage 6: final 3D animation, the ghost pedals along a wet cobblestone street"><br><sub><b>6 · v2 motion</b><br>Kling 4.0: pedalling, spinning spokes, moving shadows</sub></td>
+</tr>
+</table>
+
+<sub>What changed at each step: the reviewer flagged the flat bike, the brief was rewritten (bike parts, seated pose, shadows, one ghost only), four variants per shot were generated, the best one was picked by frame review, and only then animated. 28 key frames and 5 clips for one 18-second reel.</sub>
+
 | Tool | What it is for | Status |
 |---|---|---|
 | **Higgsfield** | Cinematic camera moves and video models in one studio | ✅ In use: Ride 001 v1 key frames |
