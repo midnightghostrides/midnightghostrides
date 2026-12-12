@@ -165,14 +165,14 @@ Where the ghost rides: long rides on YouTube, short clips on TikTok, and soon In
 
 <b><a href="https://www.youtube.com/@midnightghostrides">YouTube</a></b> · English<br>
 <sub>Full night rides and 3D reels. Ride 001 is live.</sub><br>
-<a href="https://www.youtube.com/@midnightghostrides"><img alt="@midnightghostrides subscribers" src="https://img.shields.io/youtube/channel/subscribers/UCPkNunCwBZ8-Z-YOM8fOOZg?style=flat-square&label=@midnightghostrides&logo=youtube&logoColor=white&color=9d8cff&labelColor=12102a"></a>
+<a href="https://www.youtube.com/@midnightghostrides"><img alt="YouTube @midnightghostrides" src="https://img.shields.io/badge/YouTube-%40midnightghostrides-12102a?style=flat-square&logo=youtube&logoColor=white"></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="assets/cards/youtube-fr.jpg" alt="Fantôme de Minuit sur YouTube" width="100%"></a>
 
 <b><a href="https://www.youtube.com/@fantomedeminuitvelo">YouTube</a></b> · français<br>
 <sub>The French twin channel: Fantôme de Minuit.</sub><br>
-<a href="https://www.youtube.com/@fantomedeminuitvelo"><img alt="@fantomedeminuitvelo subscribers" src="https://img.shields.io/youtube/channel/subscribers/UCoLI2v_13e6HGpb4DiY7BUg?style=flat-square&label=@fantomedeminuitvelo&logo=youtube&logoColor=white&color=9d8cff&labelColor=12102a"></a>
+<a href="https://www.youtube.com/@fantomedeminuitvelo"><img alt="YouTube @fantomedeminuitvelo" src="https://img.shields.io/badge/YouTube-%40fantomedeminuitvelo-12102a?style=flat-square&logo=youtube&logoColor=white"></a>
 </td>
 </tr>
 <tr>
