@@ -7,6 +7,7 @@
 <a href="https://www.youtube.com/@midnightghostrides"><img src="https://img.shields.io/badge/YouTube-EN-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube English"></a>
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/YouTube-FR-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube français"></a>
 <a href="https://www.tiktok.com/@midnightghostrides"><img src="https://img.shields.io/badge/TikTok-@midnightghostrides-12102a?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+<a href="https://www.instagram.com/midnightghostrides/"><img src="https://img.shields.io/badge/Instagram-@midnightghostrides-12102a?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 <a href="https://github.com/midnightghostrides?tab=followers"><img src="https://img.shields.io/github/followers/midnightghostrides?style=for-the-badge&color=9d8cff&labelColor=12102a&logo=github" alt="GitHub followers"></a>
 <img src="https://komarev.com/ghpvc/?username=midnightghostrides&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
 </p>
@@ -181,7 +182,7 @@ An endless night ride you can play in the browser. It was built end to end with 
 
 <h2 id="social">📱 Social media</h2>
 
-Where the ghost rides: long rides on YouTube, short clips on TikTok, and soon Instagram. Same handle everywhere: <b>@midnightghostrides</b>.
+Where the ghost rides: long rides on YouTube, short clips on TikTok and Instagram. Same handle everywhere: <b>@midnightghostrides</b>.
 
 <table>
 <tr>
@@ -209,11 +210,11 @@ Where the ghost rides: long rides on YouTube, short clips on TikTok, and soon In
 <a href="https://www.tiktok.com/@midnightghostrides"><img alt="TikTok @midnightghostrides" src="https://img.shields.io/badge/TikTok-@midnightghostrides-12102a?style=flat-square&logo=tiktok&logoColor=white"></a>
 </td>
 <td width="50%" valign="top">
-<a href="#social"><img src="assets/cards/social-instagram.jpg" alt="Midnight Ghost on Instagram, coming soon" width="100%"></a>
+<a href="https://www.instagram.com/midnightghostrides/"><img src="assets/cards/social-instagram.jpg" alt="Midnight Ghost on Instagram" width="100%"></a>
 
-<b><a href="#social">Instagram</a></b> · coming soon<br>
-<sub>Reels and behind-the-scenes carousels. Launching soon.</sub><br>
-<img alt="Instagram coming soon" src="https://img.shields.io/badge/Instagram-coming%20soon-555?style=flat-square&logo=instagram&logoColor=white">
+<b><a href="https://www.instagram.com/midnightghostrides/">Instagram</a></b> · reels<br>
+<sub>Reels and behind-the-scenes carousels.</sub><br>
+<a href="https://www.instagram.com/midnightghostrides/"><img alt="Instagram @midnightghostrides" src="https://img.shields.io/badge/Instagram-@midnightghostrides-12102a?style=flat-square&logo=instagram&logoColor=white"></a>
 </td>
 </tr>
 </table>
