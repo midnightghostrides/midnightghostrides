@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://midnightghostrides.github.io"><img src="https://img.shields.io/badge/Site-midnightghostrides.github.io-f2dfa4?style=for-the-badge&labelColor=12102a" alt="Site"></a>
-<a href="https://midnight-ghost.vercel.app"><img src="https://img.shields.io/badge/Portfolio-midnight--ghost.vercel.app-9d8cff?style=for-the-badge&labelColor=12102a" alt="Portfolio"></a>
+<a href="https://midnightghost.shop"><img src="https://img.shields.io/badge/Studio-midnightghost.shop-ff9db4?style=for-the-badge&labelColor=12102a" alt="Studio site"></a>
 <a href="#experience"><img src="https://img.shields.io/badge/CompTIA-A%2B%20certified-f2dfa4?style=for-the-badge&labelColor=12102a" alt="CompTIA A+ certified"></a>
 <a href="https://www.youtube.com/@midnightghostrides"><img src="https://img.shields.io/badge/YouTube-EN-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube English"></a>
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/YouTube-FR-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube français"></a>
@@ -12,7 +12,7 @@
 <img src="https://komarev.com/ghpvc/?username=midnightghostrides&label=profile%20views&color=9d8cff&style=for-the-badge" alt="Profile views">
 </p>
 
-<p align="center"><a href="https://midnight-ghost.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;CompTIA+A%2B+certified;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Luma+%C2%B7+Veo;Brand+systems+generated+from+code;Credited+on+Grand+Theft+Auto+VI;15%2B+years+of+hands-on+IT;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
+<p align="center"><a href="https://midnightghost.shop"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=9D8CFF&center=true&vCenter=true&width=760&lines=AI+workflows%3A+agents+that+build%2C+humans+that+review;CompTIA+A%2B+certified;Night-ride+video%3A+covers%2C+overlays%2C+thumbnails;AI+video+lab%3A+Higgsfield+%C2%B7+Kling+%C2%B7+Runway+%C2%B7+Luma+%C2%B7+Veo;Brand+systems+generated+from+code;Credited+on+Grand+Theft+Auto+VI;15%2B+years+of+hands-on+IT;From+C%2B%2B+compilers+to+AI+agents;English+%C2%B7+Fran%C3%A7ais" alt="What I do"></a></p>
 
 ## 🗺️ Map
 
@@ -84,18 +84,18 @@ A bilingual night-ride brand: a ghost on a bicycle rides from one place to anoth
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://midnight-ghost.vercel.app"><img src="assets/cards/site-en.jpg" alt="Midnight Ghost portfolio" width="100%"></a>
+<a href="https://midnightghost.shop"><img src="assets/cards/site-en.jpg" alt="Midnight Ghost Studio site" width="100%"></a>
 
-<b><a href="https://midnight-ghost.vercel.app">Portfolio site</a></b><br>
-<sub>Skills pathway, the C++ to AI generation story, AI roles, case study, experience and contact. Built for people and for AI crawlers.</sub><br>
-<a href="https://midnight-ghost.vercel.app"><img alt="midnight-ghost.vercel.app status" src="https://img.shields.io/website?url=https%3A%2F%2Fmidnight-ghost.vercel.app&label=midnight-ghost.vercel.app&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <a href="https://github.com/midnightghostrides/midnight-ghost"><img alt="midnight-ghost repo" src="https://img.shields.io/badge/repo-midnight--ghost-12102a?style=flat-square&logo=github"></a>
+<b><a href="https://midnightghost.shop">Midnight Ghost Studio</a></b> · midnightghost.shop<br>
+<sub>The studio site on its own domain: a scroll-driven night film, real client work, clear prices from €1,500, a live estimator and a two-minute brief that lands in the studio inbox.</sub><br>
+<a href="https://midnightghost.shop"><img alt="midnightghost.shop status" src="https://img.shields.io/website?url=https%3A%2F%2Fmidnightghost.shop&label=midnightghost.shop&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a> <a href="https://github.com/midnightghostrides/midnight-ghost"><img alt="midnight-ghost repo" src="https://img.shields.io/badge/repo-midnight--ghost-12102a?style=flat-square&logo=github"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://midnight-ghost.vercel.app/fr/"><img src="assets/cards/site-fr.jpg" alt="Midnight Ghost, version française" width="100%"></a>
+<a href="https://midnightghost.shop/fr/"><img src="assets/cards/site-fr.jpg" alt="Midnight Ghost, version française" width="100%"></a>
 
-<b><a href="https://midnight-ghost.vercel.app/fr/">Version française</a></b><br>
-<sub>The same portfolio in French, with hreflang links and its own share image.</sub><br>
-<a href="https://midnight-ghost.vercel.app/fr/"><img alt="French site status" src="https://img.shields.io/website?url=https%3A%2F%2Fmidnight-ghost.vercel.app%2Ffr%2F&label=%2Ffr%2F&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
+<b><a href="https://midnightghost.shop/fr/">Version française</a></b><br>
+<sub>The same studio site in French, with hreflang links, its own share image and a French brief form.</sub><br>
+<a href="https://midnightghost.shop/fr/"><img alt="French site status" src="https://img.shields.io/website?url=https%3A%2F%2Fmidnightghost.shop%2Ffr%2F&label=%2Ffr%2F&up_message=live&up_color=9d8cff&down_message=offline&style=flat-square"></a>
 </td>
 </tr>
 <tr>
@@ -112,6 +112,43 @@ A bilingual night-ride brand: a ghost on a bicycle rides from one place to anoth
 <b><a href="https://www.youtube.com/@fantomedeminuitvelo">Fantôme de Minuit</a></b> · YouTube, français<br>
 <sub>The French twin channel, cross-linked with the English one.</sub><br>
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img alt="@fantomedeminuitvelo" src="https://img.shields.io/badge/YouTube-%40fantomedeminuitvelo-12102a?style=flat-square&logo=youtube&logoColor=white"></a>
+</td>
+</tr>
+</table>
+
+<h3 id="site-evolution">🌗 How the site evolved: from a developer portfolio to a studio that takes orders</h3>
+
+The first site spoke to developers. The rebuild speaks to clients: what we make, what it costs, and how to start tonight.
+
+<p align="center"><a href="https://midnightghost.shop"><img src="assets/site-evolution/before-after.jpg" alt="Before and after: v1 developer portfolio on vercel.app next to v2 studio site on midnightghost.shop" width="100%"></a></p>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://midnightghost.shop/#night"><img src="assets/site-evolution/v2-film.jpg" alt="Scroll-driven night film on the studio site" width="100%"></a>
+<b>1 · Scroll film</b><br><sub>141 frames scrubbed by scroll: one project told as one night ride, from 21:00 brief to 05:40 launch.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://midnightghost.shop/#work"><img src="assets/site-evolution/v2-work.jpg" alt="Real client work cards" width="100%"></a>
+<b>2 · Real work</b><br><sub>Live client sites first, each with the problem it solved. A switch shows the original brief.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://midnightghost.shop/#pricing"><img src="assets/site-evolution/v2-pricing.jpg" alt="Clear prices and estimator" width="100%"></a>
+<b>3 · Clear prices</b><br><sub>Three lanes from €1,500 / €4,000 / €8,000, plus a live estimator that pre-fills the brief.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://midnightghost.shop"><img src="assets/cards/site-fr.jpg" alt="French version on the own domain" width="100%"></a>
+<b>4 · Own domain</b><br><sub><code>midnightghost.shop</code> with DNS on Cloudflare, HTTPS on Vercel. The old vercel.app address forwards here.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://midnightghost.shop/#start"><img src="assets/site-evolution/mail.jpg" alt="Designed notification email for a new brief" width="100%"></a>
+<b>5 · Brief → inbox</b><br><sub>The form posts to a Cloudflare Worker that sends a designed email with an animated header. <code>hello@</code> forwards too.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://midnightghost.shop"><img src="assets/site-evolution/story-ad.gif" alt="10 second Instagram Story ad made from site and game footage" width="100%"></a>
+<b>6 · 10 s Story ad</b><br><sub>Frame-exact captures of the site and the game, composited with whip pans, a light-trail wipe and an iris. English and French cuts.</sub>
 </td>
 </tr>
 </table>
@@ -134,7 +171,7 @@ The first episode, made end to end by the AI agent and then rebuilt in 3D: from 
 
 <b><a href="https://youtu.be/MgLYs-yUzJ4">3D reel</a></b> · 18 s, sound on<br>
 <sub>Clock tower, lamp-lit street, stone bridge, hill under the moon. Key frames in Nano Banana 3, motion in Kling 4.0.</sub><br>
-<a href="https://youtu.be/MgLYs-yUzJ4"><img alt="YouTube EN" src="https://img.shields.io/badge/YouTube-EN-12102a?style=flat-square&logo=youtube&logoColor=white"></a> <a href="https://youtu.be/ZVb57VRl28A"><img alt="YouTube FR" src="https://img.shields.io/badge/YouTube-FR-12102a?style=flat-square&logo=youtube&logoColor=white"></a> <a href="https://midnightghostrides.github.io/#lab"><img alt="Pages watch" src="https://img.shields.io/badge/Pages-watch-9d8cff?style=flat-square&logo=github"></a> <a href="https://midnight-ghost.vercel.app/#lab"><img alt="portfolio AI video lab" src="https://img.shields.io/badge/portfolio-AI video lab-12102a?style=flat-square"></a>
+<a href="https://youtu.be/MgLYs-yUzJ4"><img alt="YouTube EN" src="https://img.shields.io/badge/YouTube-EN-12102a?style=flat-square&logo=youtube&logoColor=white"></a> <a href="https://youtu.be/ZVb57VRl28A"><img alt="YouTube FR" src="https://img.shields.io/badge/YouTube-FR-12102a?style=flat-square&logo=youtube&logoColor=white"></a> <a href="https://midnightghostrides.github.io/#lab"><img alt="Pages watch" src="https://img.shields.io/badge/Pages-watch-9d8cff?style=flat-square&logo=github"></a> <a href="https://midnightghost.shop/#lab"><img alt="portfolio AI video lab" src="https://img.shields.io/badge/portfolio-AI video lab-12102a?style=flat-square"></a>
 </td>
 </tr>
 <tr>
@@ -162,15 +199,15 @@ An endless night ride you can play in the browser. It was built end to end with 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://midnight-ghost.vercel.app/ride/"><img src="assets/cards/game-cover.jpg" alt="Midnight Ghost Ride title screen" width="100%"></a>
+<a href="https://midnightghost.shop/ride/"><img src="assets/cards/game-cover.jpg" alt="Midnight Ghost Ride title screen" width="100%"></a>
 
-<b><a href="https://midnight-ghost.vercel.app/ride/">▶ Play now</a></b> · desktop and phone<br>
+<b><a href="https://midnightghost.shop/ride/">▶ Play now</a></b> · desktop and phone<br>
 <sub>Space / ↑ jump · ↓ duck · phone: tap to jump, swipe down to duck</sub><br>
-<a href="https://midnight-ghost.vercel.app/ride/"><img alt="Play on Vercel" src="https://img.shields.io/badge/Play-Vercel-00f0ff?style=flat-square&logo=vercel&logoColor=white&labelColor=12102a"></a>
+<a href="https://midnightghost.shop/ride/"><img alt="Play at midnightghost.shop/ride" src="https://img.shields.io/badge/Play-midnightghost.shop%2Fride-00f0ff?style=flat-square&logo=googlechrome&logoColor=white&labelColor=12102a"></a>
 <a href="https://midnightghostrides.github.io/ride/"><img alt="Play on GitHub Pages" src="https://img.shields.io/badge/Play-GitHub%20Pages-6b2fd1?style=flat-square&logo=github&logoColor=white&labelColor=12102a"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://midnight-ghost.vercel.app/ride/"><img src="assets/cards/game-play.gif" alt="Midnight Ghost Ride gameplay" width="100%"></a>
+<a href="https://midnightghost.shop/ride/"><img src="assets/cards/game-play.gif" alt="Midnight Ghost Ride gameplay" width="100%"></a>
 
 <b>Gameplay</b> · 16-bit neon pixel art<br>
 <sub>Canvas + vanilla JS · parallax city · Web Audio synthwave · high score saved</sub><br>
@@ -684,7 +721,8 @@ Thirteen practice areas, from AI engineering down to the cable in the wall. Each
 AI workflow projects, brand work, job offers or collaborations, in English or French.
 
 <p>
-<a href="https://midnight-ghost.vercel.app/#contact"><img src="https://img.shields.io/badge/Get%20in%20touch-contact%20form-9d8cff?style=for-the-badge&labelColor=12102a" alt="Contact form"></a>
+<a href="mailto:hello@midnightghost.shop"><img src="https://img.shields.io/badge/Email-hello%40midnightghost.shop-ff9db4?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=12102a" alt="Email hello@midnightghost.shop"></a>
+<a href="https://midnightghost.shop/#start"><img src="https://img.shields.io/badge/Get%20in%20touch-two--minute%20brief-9d8cff?style=for-the-badge&labelColor=12102a" alt="Contact form"></a>
 <a href="https://www.youtube.com/@midnightghostrides"><img src="https://img.shields.io/badge/Watch-Midnight%20Ghost-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="Midnight Ghost"></a>
 <a href="https://www.youtube.com/@fantomedeminuitvelo"><img src="https://img.shields.io/badge/Regarder-Fant%C3%B4me%20de%20Minuit-12102a?style=for-the-badge&logo=youtube&logoColor=white" alt="Fantôme de Minuit"></a>
 </p>
