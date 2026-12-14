@@ -16,7 +16,7 @@
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Game](#game) · [Social](#social) · [Client work](#clients) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Game](#game) · [Merch](#merch) · [Social](#social) · [Client work](#clients) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit a CompTIA A+ certification, more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
 
@@ -194,7 +194,7 @@ The first episode, made end to end by the AI agent and then rebuilt in 3D: from 
 
 <h2 id="game">🎮 Midnight Ghost Ride · the game</h2>
 
-An endless night ride you can play in the browser. It was built end to end with an AI agent: one HTML file, with the art and synth sound drawn in code and no libraries. Jump the barriers, duck the bats and drones, and every 500 points you hit ghost mode.
+An endless night ride you can play in the browser. It was built end to end with an AI agent: one HTML file, with the art and synth sound drawn in code and no libraries. Jump the barriers and the café tables where two diners share red wine, duck the bats and drones, deliver khinkali for Pain et Pinot, and every 500 points you hit ghost mode. On the studio site, the <b>JOIN</b> button in the header, strung with New Year lights, takes players straight in.
 
 <table>
 <tr>
@@ -209,13 +209,41 @@ An endless night ride you can play in the browser. It was built end to end with 
 <td width="50%" valign="top">
 <a href="https://midnightghost.shop/ride/"><img src="assets/cards/game-play.gif" alt="Midnight Ghost Ride gameplay" width="100%"></a>
 
-<b>Gameplay</b> · 16-bit neon pixel art<br>
+<b>Gameplay</b> · jump the café table, grab the khinkali<br>
 <sub>Canvas + vanilla JS · parallax city · Web Audio synthwave · high score saved</sub><br>
 <img alt="HTML5 Canvas" src="https://img.shields.io/badge/HTML5-Canvas-ff3860?style=flat-square&logo=html5&logoColor=white&labelColor=12102a">
 <img alt="No libraries" src="https://img.shields.io/badge/libraries-0-e8faff?style=flat-square&labelColor=12102a">
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://midnightghost.shop/ride/"><img src="assets/cards/game-table.jpg" alt="Pixel café table with two diners raising glasses of red wine, the ghost rider about to jump it" width="100%"></a>
+
+<b>Café table</b> · new obstacle<br>
+<sub>Two diners at a candle-lit table raise their red wine every few seconds. Jump it, or the night ends there.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://midnightghost.shop/ride/"><img src="assets/cards/game-khinkali.jpg" alt="Pain et Pinot rooftop sign topped by a pixel plate of khinkali, the ghost carrying an order" width="100%"></a>
+
+<b>Khinkali delivery</b> · Pain et Pinot<br>
+<sub>The restaurant's rooftop sign now serves a steaming plate of khinkali. Grab the order on the road and jump it into the DROP window for +40.</sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://midnightghost.shop/ride/"><img src="assets/cards/site-join.jpg" alt="Studio site header: a pink JOIN button dressed in twinkling New Year string lights, next to the language switch" width="100%"></a>
+<sub><b>JOIN</b> on <a href="https://midnightghost.shop">midnightghost.shop</a>: one tap from the studio site into the game.</sub>
+</td>
+</tr>
 </table>
+
+<h2 id="merch">🛍️ Drop 01 · merch</h2>
+
+One character, a whole line: 18 products with front, back and side mock-ups, print files ready for production, and a lookbook worn on the street. On the studio site the collection has filters, a full-screen viewer and a <b>Lights off</b> switch that makes the glow keychain and the reflective band light up.
+
+<p align="center"><a href="https://midnightghost.shop/#drop"><img src="assets/merch/lookbook.jpg" alt="Lookbook: six photos of people wearing Midnight Ghost hoodies and tees on old-town streets" width="100%"></a></p>
+<p align="center"><a href="https://midnightghost.shop/#drop"><img src="assets/merch/products.jpg" alt="18 Midnight Ghost products: hoodies, tees, beanie, socks, cap, mug, tote, phone case, notebook, mouse pad, bike bottle, pens, stickers, pins, glow keychain and reflective band" width="100%"></a></p>
+<p align="center"><a href="https://midnightghost.shop/#drop"><img src="https://img.shields.io/badge/See%20the%20drop-midnightghost.shop%2F%23drop-ff9db4?style=for-the-badge&labelColor=12102a" alt="See the drop"></a></p>
 
 <h2 id="social">📱 Social media</h2>
 
