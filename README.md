@@ -16,7 +16,7 @@
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Game](#game) · [Merch](#merch) · [Social](#social) · [Client work](#clients) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Game](#game) · [Merch](#merch) · [Social](#social) · [Client work](#clients) · [Concepts](#concepts) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit a CompTIA A+ certification, more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
 
@@ -283,6 +283,15 @@ Where the ghost rides: long rides on YouTube, short clips on TikTok and Instagra
 </td>
 </tr>
 </table>
+
+<h2 id="concepts">🍝 Restaurant concepts · Nice</h2>
+
+Three homepage concepts for independent restaurants in Nice that don't have a website yet. Each one has its own palette, type and hand-drawn SVG hero, a FR/EN switch, a menu built for phones and a booking button that stays on screen. Names are left out until the owners say yes.
+
+<p align="center"><img src="assets/maquettes/phones.jpg" alt="Three phone mock-ups: a cream and tomato-red pasta bar, a green and gold fresh-pasta shop, and a dark olive and terracotta family bistro, each showing its hero and menu" width="100%"></p>
+<p align="center"><img src="assets/maquettes/desktop.jpg" alt="The same three restaurant concepts on desktop: Pasta, presto; Fait main, chaque matin; Comme à la maison" width="100%"></p>
+
+<p align="center"><img alt="3 concepts" src="https://img.shields.io/badge/concepts-3-9d8cff?style=flat-square"> <img alt="FR EN" src="https://img.shields.io/badge/languages-FR%20EN-12102a?style=flat-square"> <img alt="mobile first" src="https://img.shields.io/badge/mobile-first-12102a?style=flat-square"> <img alt="no framework" src="https://img.shields.io/badge/HTML%20%2B%20CSS-no%20framework-12102a?style=flat-square"></p>
 
 <h2 id="clients">🍷 Client work</h2>
 
