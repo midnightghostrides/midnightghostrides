@@ -286,7 +286,7 @@ Where the ghost rides: long rides on YouTube, short clips on TikTok and Instagra
 
 <h2 id="ghostdesk">🧾 Ghostdesk · restaurant system</h2>
 
-Our own product: a restaurant and fast-food system that runs on our servers. Till, kitchen display, delivery, recipe costing to the gram, stock that counts itself, refunds with a trail, profit & loss, and a control panel where the studio runs every restaurant. English, French and Georgian. **[Open the live demo](https://panel.midnightghost.shop/?demo)**, no sign-up (switch between owner, manager, cashier and the studio's Platform view).
+Our own product: a restaurant and fast-food system that runs on our servers. Till, kitchen display, delivery, recipe costing to the gram, stock that counts itself, refunds with a trail, profit & loss, and a control panel where the studio runs every restaurant. English, French and Georgian. **[Open the live demo](https://panel.midnightghost.shop/?demo)**, no sign-up (switch between owner, manager, cashier and the studio's Platform view). It runs on any POS terminal, tablet or phone.
 
 <table>
 <tr>
@@ -310,6 +310,9 @@ Our own product: a restaurant and fast-food system that runs on our servers. Til
 | P&L without spreadsheets | Revenue, VAT, cost of goods, expenses, commissions and net profit; end-of-day Z-report |
 | No passwords to leak | One-time email codes; cashiers never see profit; strict security policy |
 | Connects to your tools | Webhooks to Slack, Discord, Zapier or Make, daily email summary, health check for uptime monitors |
+| Any POS terminal or tablet | Sunmi, PAX, iMin and other Android terminals, Android tablets, iPads and handhelds; the till fits the screen with big touch buttons, installs as an app, runs full screen and keeps the screen on |
+| Scanner and receipt printer | USB or Bluetooth barcode scanners add items to the cart; receipts on 80 or 58 mm thermal printers or A4, printed automatically after payment if wanted |
+| An account for every person | The studio panel creates owner, manager and cashier accounts in the right restaurant, sends a welcome email, moves people between branches and protects the last owner |
 
 <p align="center"><img alt="Cloudflare Workers" src="https://img.shields.io/badge/server-Cloudflare%20Workers-9d8cff?style=flat-square&logo=cloudflare&logoColor=white"> <img alt="D1" src="https://img.shields.io/badge/database-D1%20·%20Western%20Europe-12102a?style=flat-square"> <img alt="offline" src="https://img.shields.io/badge/offline-ready-9d8cff?style=flat-square"> <img alt="delivery" src="https://img.shields.io/badge/delivery-own%20%2B%20platforms-12102a?style=flat-square"> <img alt="languages" src="https://img.shields.io/badge/languages-EN%20FR%20KA-9d8cff?style=flat-square"> <a href="https://github.com/midnightghostrides/ghostdesk"><img alt="repo" src="https://img.shields.io/badge/code-ghostdesk-12102a?style=flat-square&logo=github"></a></p>
 
