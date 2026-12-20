@@ -286,16 +286,16 @@ Where the ghost rides: long rides on YouTube, short clips on TikTok and Instagra
 
 <h2 id="ghostdesk">🧾 Ghostdesk · restaurant system</h2>
 
-Our own product: a restaurant and fast-food system that runs on our servers. Till, kitchen display, delivery, recipe costing to the gram, stock that counts itself, refunds with a trail, profit & loss, and a control panel where the studio runs every restaurant. English, French and Georgian. **[Open the live demo](https://midnightghost.shop/console/?demo)**, no sign-up (switch between owner, manager, cashier and the studio's Platform view).
+Our own product: a restaurant and fast-food system that runs on our servers. Till, kitchen display, delivery, recipe costing to the gram, stock that counts itself, refunds with a trail, profit & loss, and a control panel where the studio runs every restaurant. English, French and Georgian. **[Open the live demo](https://panel.midnightghost.shop/?demo)**, no sign-up (switch between owner, manager, cashier and the studio's Platform view).
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://midnightghost.shop/console/?demo"><img src="assets/ghostdesk/dashboard.jpg" alt="Ghostdesk dashboard: revenue, orders, food cost and net profit with sparklines, sales and cost chart, low stock, best sellers and menu engineering" width="100%"></a><br><sub><b>Dashboard</b> · revenue, food cost, profit, menu engineering</sub></td>
-<td width="50%" valign="top"><a href="https://midnightghost.shop/console/?demo#kds"><img src="assets/ghostdesk/kitchen.jpg" alt="Ghostdesk kitchen display: tickets in New, Preparing and Ready columns with order type, table, notes and timers" width="100%"></a><br><sub><b>Kitchen display</b> · tickets in seconds, timers, sound</sub></td>
+<td width="50%" valign="top"><a href="https://panel.midnightghost.shop/?demo"><img src="assets/ghostdesk/dashboard.jpg" alt="Ghostdesk dashboard: revenue, orders, food cost and net profit with sparklines, sales and cost chart, low stock, best sellers and menu engineering" width="100%"></a><br><sub><b>Dashboard</b> · revenue, food cost, profit, menu engineering</sub></td>
+<td width="50%" valign="top"><a href="https://panel.midnightghost.shop/?demo#kds"><img src="assets/ghostdesk/kitchen.jpg" alt="Ghostdesk kitchen display: tickets in New, Preparing and Ready columns with order type, table, notes and timers" width="100%"></a><br><sub><b>Kitchen display</b> · tickets in seconds, timers, sound</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://midnightghost.shop/console/?demo#dlv"><img src="assets/ghostdesk/delivery.jpg" alt="Ghostdesk delivery board: orders ready to dispatch, on the way and delivered, with customer, address, map link, courier and cash to collect" width="100%"></a><br><sub><b>Delivery</b> · own couriers and Uber Eats, Deliveroo, Wolt, Glovo</sub></td>
-<td width="50%" valign="top"><a href="https://midnightghost.shop/console/?demo=super"><img src="assets/ghostdesk/platform.jpg" alt="Ghostdesk platform panel for the studio: restaurants, accounts, orders per day, support tickets and new restaurants" width="100%"></a><br><sub><b>Platform</b> · clients, billing, support, announcements</sub></td>
+<td width="50%" valign="top"><a href="https://panel.midnightghost.shop/?demo#dlv"><img src="assets/ghostdesk/delivery.jpg" alt="Ghostdesk delivery board: orders ready to dispatch, on the way and delivered, with customer, address, map link, courier and cash to collect" width="100%"></a><br><sub><b>Delivery</b> · own couriers and Uber Eats, Deliveroo, Wolt, Glovo</sub></td>
+<td width="50%" valign="top"><a href="https://panel.midnightghost.shop/?demo=super"><img src="assets/ghostdesk/platform.jpg" alt="Ghostdesk platform panel for the studio: restaurants, accounts, orders per day, support tickets and new restaurants" width="100%"></a><br><sub><b>Platform</b> · clients, billing, support, announcements</sub></td>
 </tr>
 </table>
 
