@@ -16,7 +16,7 @@
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Game](#game) · [Merch](#merch) · [Social](#social) · [Client work](#clients) · [Concepts](#concepts) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Game](#game) · [Merch](#merch) · [Social](#social) · [Client work](#clients) · [Ghostdesk](#ghostdesk) · [Concepts](#concepts) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit a CompTIA A+ certification, more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
 
@@ -283,6 +283,24 @@ Where the ghost rides: long rides on YouTube, short clips on TikTok and Instagra
 </td>
 </tr>
 </table>
+
+<h2 id="ghostdesk">🧾 Ghostdesk · restaurant system</h2>
+
+Our own product: a restaurant and fast-food system that runs on our servers. Till, recipe costing to the gram, stock that counts itself, purchases at weighted-average cost, waste, expenses and profit & loss with VAT, for owners, managers and cashiers. **[Open the live demo](https://midnightghost.shop/console/?demo)**, no sign-up.
+
+<p align="center"><a href="https://midnightghost.shop/console/?demo"><img src="assets/ghostdesk/dashboard.jpg" alt="Ghostdesk dashboard: revenue, orders, food cost and net profit cards, a 30-day sales and cost chart, low stock list and best sellers" width="100%"></a></p>
+<p align="center"><a href="https://midnightghost.shop/console/?demo"><img src="assets/ghostdesk/pos.jpg" alt="Ghostdesk point of sale: menu tiles by category and an order with VAT, discount and card or cash buttons" width="100%"></a></p>
+
+| What the business gets | How |
+|---|---|
+| Real food cost per dish | Recipes costed to the gram, waste included, with a suggested price for the target margin |
+| Stock that counts itself | Every sale deducts its ingredients; low items are flagged before they run out |
+| Selling never stops | The till works offline and syncs when the internet is back, never twice |
+| Same numbers on every screen | Owner, manager and cashier see changes within seconds |
+| No passwords to leak | One-time email codes; cashiers never see profit |
+| P&L without spreadsheets | Revenue, VAT, cost of goods, expenses and net profit by day, week or month, plus menu engineering |
+
+<p align="center"><img alt="Cloudflare Workers" src="https://img.shields.io/badge/server-Cloudflare%20Workers-9d8cff?style=flat-square&logo=cloudflare&logoColor=white"> <img alt="D1" src="https://img.shields.io/badge/database-D1%20·%20Western%20Europe-12102a?style=flat-square"> <img alt="offline" src="https://img.shields.io/badge/offline-ready-9d8cff?style=flat-square"> <img alt="languages" src="https://img.shields.io/badge/languages-EN%20FR%20KA-12102a?style=flat-square"> <a href="https://github.com/midnightghostrides/ghostdesk"><img alt="repo" src="https://img.shields.io/badge/code-ghostdesk-12102a?style=flat-square&logo=github"></a></p>
 
 <h2 id="concepts">🍝 Restaurant concepts · Nice</h2>
 
