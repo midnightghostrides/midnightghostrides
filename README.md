@@ -16,7 +16,7 @@
 
 ## 🗺️ Map
 
-[Midnight Ghost](#midnight-ghost) · [Game](#game) · [Merch](#merch) · [Social](#social) · [Client work](#clients) · [Ghostdesk](#ghostdesk) · [Concepts](#concepts) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
+[Midnight Ghost](#midnight-ghost) · [Game](#game) · [Merch](#merch) · [Social](#social) · [Client work](#clients) · [Meta Ads](#ads) · [Ghostdesk](#ghostdesk) · [Concepts](#concepts) · [Collaborations](#collabs) · [Roleplay](#roleplay) · [Open source](#open-source) · [SEO · GEO · AIO](#seo) · [Booking](#booking) · [Delivery](#delivery) · [Mail](#mail) · [Video & AI creative](#video) · [Case study](#case-study) · [Skills pathway](#pathway) · [Experience](#experience) · [Services](#services) · [Stack](#stack) · [Activity](#activity) · [Contact](#contact)
 
 **Midnight Ghost** works on AI workflow design and brand systems: a millennial path that started with C and C++ and now runs through AI agents. I direct AI agents to design, build and publish, with a human review at every step that touches a real account. Behind that sit a CompTIA A+ certification, more than fifteen years of hands-on IT (networks, system administration, security monitoring, game-server backends) and a credit on *Grand Theft Auto VI*.
 
@@ -63,8 +63,9 @@ mindmap
       AI video lab
     Client work
       Pain et Pinot
+      Meta Ads analysis and launch
     Services
-      13 practice areas
+      14 practice areas
       AI web apps games
       Cloud security IT support
       CCTV and cabling
@@ -327,7 +328,7 @@ Three homepage concepts for independent restaurants in Nice that don't have a we
 
 <h2 id="clients">🍷 Client work</h2>
 
-Websites built for real businesses, end to end.
+Websites and ad campaigns for real businesses.
 
 <table>
 <tr>
@@ -347,6 +348,33 @@ Websites built for real businesses, end to end.
 </td>
 </tr>
 </table>
+
+<h3 id="ads">📣 Meta Ads: sales analysis and campaign launch</h3>
+
+Paid social for an event agency: first an analysis of what past campaigns really sold and to whom, then a new campaign built on it. The client's name, budgets and results stay private.
+
+| Service | What was done |
+|---|---|
+| 📊 **Sales analysis** | Campaigns for four events picked out of an account with 84, then compared on spend, link clicks, purchases, revenue, cost per purchase and ROAS |
+| 👥 **Audience analysis** | Age, gender, region and platform, plus which ad set actually sold; the ages that bought were not always the ages the budget went to |
+| 🔎 **Campaign audit** | Why results differed: budget on traffic and engagement versus sales, broad versus narrow targeting, and purchase numbers that looked incomplete |
+| 🧭 **Recommendations** | Budget split, target groups, retargeting and lookalike audiences for the next campaigns |
+| 🎯 **Campaign setup** | Goal, age, language, region, daily budget and schedule for a new event in Meta Ads Manager |
+| ✍️ **Ad copy** | Two text variants in Russian, English and French; the ad runs in Russian for a Russian-speaking audience |
+| 🧪 **Pixel and consent check** | Pixel tested on the ticket page; it recorded page views but no purchases and loaded without a consent prompt, so the campaign launched without it, on link clicks |
+| 🛠️ **Launch and fixes** | Wrong Instagram identity, broken ticket link and button, and a failed first publish, all fixed before the ad went live |
+
+```mermaid
+flowchart LR
+  A[Past campaigns] --> B[Sales and audience analysis]
+  B --> C[Recommendations]
+  C --> D[Targeting, budget and copy]
+  D --> E[Pixel and link checks]
+  E --> F[Client approves and publishes]
+  F --> G[Results review]
+```
+
+<sub>The client approved the texts, budget and audience and pressed publish. The first results review is still to come.</sub>
 
 <h2 id="collabs">🤝 Collaborations with LIKE A KING INC.</h2>
 
@@ -727,7 +755,7 @@ More than fifteen years of hands-on IT came before the AI layer. Roles are descr
 
 <h2 id="services">🛠️ Services</h2>
 
-Thirteen practice areas, from AI engineering down to the cable in the wall. Each one names the work behind it; where there is nothing to show yet, it says so.
+Fourteen practice areas, from AI engineering down to the cable in the wall. Each one names the work behind it; where there is nothing to show yet, it says so.
 
 | # | Area | What it covers | Backed by |
 |---|---|---|---|
@@ -744,6 +772,7 @@ Thirteen practice areas, from AI engineering down to the cable in the wall. Each
 | 11 | 🔌 **Structured Cabling & Network Installation** | Cat5/Cat6 and fibre, LAN and Wi-Fi, patch panels, every run tested. | Cabling for new commercial buildings. |
 | 12 | 🧪 **Research & Development** | Agents, tools and prototypes tried in the open before they reach a client. | Public experiments on GitHub. |
 | 13 | 🧭 **Business & Technology Advisory** | Vendor-neutral advice on roadmaps, requirements and budgets. | System requirements, costs and timelines agreed with managers. |
+| 14 | 📣 **Paid Social & Ads Analytics** | Meta Ads sales and audience analysis, campaign audits, setup, targeting, ad copy and tracking checks. | [Four event campaigns analysed and a new one launched](#ads) for an event agency. |
 
 <h2 id="stack">🧰 Stack</h2>
 
